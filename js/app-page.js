@@ -8,6 +8,7 @@
   var id = A.param("app");
   var app = null;
   var DL = {};
+  var CONDITIONS = { "ami-ticket": 1, "ami-vendeur": 1 };   // applications qui ont une page « Conditions d'utilisation »
 
   var ICONE_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5Z"/></svg>';
   var ICONE_DL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4 6.3 10.7l1.4-1.4L11 12.6V3ZM4 18h16v2H4v-2Z"/></svg>';
@@ -19,6 +20,25 @@
   }
   function initiales(nom) {
     return String(nom || "?").split(/\s+/).map(function (m) { return m[0]; }).join("").slice(0, 2).toUpperCase();
+  }
+
+  // Avis en haut de la page (champ « avis » de l'administration) : vide = rien d'affiché
+  function avisHtml(av) {
+    var titre = tr((av || {}).titre).trim(), texte = tr((av || {}).texte).trim();
+    if (!titre && !texte) return "";
+    var h = "", liste = "";
+    texte.split(/\n+/).forEach(function (ligne) {
+      ligne = ligne.trim(); if (!ligne) return;
+      var m = /^\d+[.)]\s+(.*)$/.exec(ligne);
+      if (m) { liste += "<li>" + lien(esc(m[1])) + "</li>"; return; }
+      if (liste) { h += "<ol>" + liste + "</ol>"; liste = ""; }
+      h += "<p>" + lien(esc(ligne)) + "</p>";
+    });
+    if (liste) h += "<ol>" + liste + "</ol>";
+    return '<aside class="app-avis" role="note" dir="auto">' + (titre ? "<h2>" + esc(titre) + "</h2>" : "") + h + "</aside>";
+  }
+  function lien(t) {   // numéro WhatsApp cliquable
+    return t.replace(/\+227[\s\d]{8,12}\d/, function (n) { return '<a href="https://wa.me/' + n.replace(/\D/g, "") + '" target="_blank" rel="noopener"><bdi>' + n + "</bdi></a>"; });
   }
 
   function rendre() {
@@ -39,6 +59,7 @@
     if (!boutons) boutons = '<span class="btn" aria-disabled="true">' + esc(t("apps.soonBtn")) + "</span>";
 
     vue.innerHTML =
+      avisHtml(app.avis) +
       '<article class="app-detail">' +
         '<div class="app-detail-head">' +
           '<div class="app-icon app-icon-lg" aria-hidden="true">' + icone + "</div>" +
@@ -51,6 +72,7 @@
         '<p class="app-detail-desc">' + esc(tr(app.description)) + "</p>" +
         '<div class="app-actions">' + boutons + "</div>" +
         '<a class="app-privacy" href="confidentialite-app.html?app=' + encodeURIComponent(app.id) + "&lang=" + A.langue() + '">' + esc(t("apps.privacy")) + "</a>" +
+        (CONDITIONS[app.id] ? ' <a class="app-privacy app-terms" href="conditions-utilisation.html?app=' + encodeURIComponent(app.id) + "&lang=" + A.langue() + '">' + esc(t("footer.terms")) + "</a>" : "") +
       "</article>";
 
     // Commentaires publiés

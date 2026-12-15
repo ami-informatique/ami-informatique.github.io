@@ -46,6 +46,234 @@
 
   <main class="legal">
     <div class="container legal-inner">
+      <!-- Textes officiels (identiques à ceux des applications) : ils remplacent le texte saisi dans l'administration
+           pour ces deux applications. Pour les modifier, il faut modifier ce fichier. -->
+      <section data-pol-app="ami-ticket" hidden>
+<div data-lang-block="fr">
+<h1>Politique de confidentialité — <bdi>AMI Ticket</bdi></h1>
+<p class="legal-date">Dernière mise à jour : 9 décembre 2026</p>
+<div class="legal-publisher"><p>Éditeur : <strong>AMI Informatique</strong>, Maradi, Niger</p><p><span>WhatsApp : </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>E-mail : </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>En bref</strong> — <bdi>AMI Ticket</bdi> gère vos routeurs MikroTik depuis votre téléphone. Vos tickets, ventes, rapports et mots de passe de routeurs restent sur votre téléphone (et sur vos propres routeurs). Notre serveur n'intervient que pour payer, renouveler ou transférer la licence, la vérifier de temps en temps, et pour l'accès à distance si vous l'activez. Pas de publicité, pas de pistage, pas de revente de données.</p></blockquote>
+<h2>1. Qui nous sommes</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> du <bdi>03/01/2021</bdi>) édite <bdi>AMI Ticket</bdi>, une application pour vendre des tickets Wi-Fi sur des routeurs MikroTik. Cette page explique quelles données l'application traite, pourquoi, et quels sont vos droits.</p>
+<h2>2. Données gardées uniquement sur votre téléphone</h2>
+<p>Les tickets, vendeurs, ventes, rapports et profils sont stockés sur votre téléphone, jamais sur notre serveur. L'application garde aussi, chiffrés sur l'appareil (Android Keystore) : les identifiants de connexion à vos routeurs MikroTik ; le code de licence activé ; un code d'appareil qui lie la licence à ce téléphone ; le code de récupération des sauvegardes. Pour les vendeurs, le propriétaire crée sur son routeur un compte limité et un code d'accès, gardés chiffrés sur son téléphone.</p>
+<h2>3. Ce que notre serveur reçoit</h2>
+<p>Notre serveur ne reçoit des données que dans ces cas :</p>
+<ul><li><strong>Paiement en ligne de la licence</strong> : Quand vous payez en ligne, l'application envoie à notre serveur : votre e-mail (obligatoire), votre téléphone (facultatif), la formule choisie, le montant, une référence de paiement et le code technique de votre appareil (16 caractères calculés à partir d'un identifiant Android ; il ne contient ni votre nom ni votre numéro). Le paiement se fait sur la page sécurisée de notre prestataire FedaPay (carte <bdi>Visa/Mastercard</bdi> ou Airtel Money) : nous ne voyons ni ne gardons votre numéro de carte, votre code secret ou votre compte mobile ; FedaPay nous indique seulement si le paiement est réussi. Nous gardons votre e-mail, la référence, le montant, la date et la licence délivrée.</li><li><strong>Vérification de la licence</strong> : Au plus tous les 60 jours (avec 14 jours de tolérance), quand une connexion existe, l'application envoie à notre serveur un identifiant technique de licence (une empreinte du code, qui ne contient ni nom ni e-mail). Le serveur répond simplement si la licence est valable ou a été désactivée (transfert, remboursement, blocage). Comme pour tout accès à internet, l'adresse IP de votre connexion est visible par notre serveur. Une panne d'internet ne bloque jamais l'application.</li><li><strong>Transfert de la licence vers un autre téléphone</strong> : Pour transférer, l'application envoie votre e-mail, le code de l'ancienne licence et le code technique du nouveau téléphone. Nous vous envoyons par e-mail un code à 6 chiffres à saisir pour confirmer. Les transferts sont limités à 3 par an.</li><li><strong>E-mails envoyés</strong> : Nous envoyons par e-mail votre licence après paiement et les codes de confirmation de transfert, par l'intermédiaire de notre prestataire d'envoi d'e-mails (Brevo). Aucun e-mail publicitaire n'est envoyé.</li></ul>
+<h2>4. Accès à distance (optionnel, <bdi>AMI Ticket</bdi> seulement)</h2>
+<p>Si vous activez l'accès à distance, le routeur est inscrit sur notre serveur relais : nous gardons son nom technique, les clés du tunnel sécurisé (WireGuard ou <bdi>L2TP/IPsec</bdi>) créées pour lui, l'identifiant de votre licence et le port de relais attribué. Quand vous gérez le routeur à distance, la connexion passe par notre serveur, qui ne fait que relayer : nous n'enregistrons ni vos tickets, ni vos ventes, ni le contenu des échanges. L'identifiant et le mot de passe MikroTik traversent le relais au moment de la connexion : utilisez un mot de passe solide et, si possible, la connexion chiffrée (<bdi>API-SSL</bdi>). Les ports de relais sont accessibles depuis internet ; le serveur limite le nombre de tentatives et bloque temporairement les adresses qui échouent. Vous pouvez demander à tout moment le retrait d'un routeur du serveur.</p>
+<h2>5. Wi-Fi gratuit (optionnel)</h2>
+<p>Si vous activez l'accès Wi-Fi gratuit, l'application configure uniquement votre propre routeur (plages horaires et sites autorisés sans ticket). Ces réglages restent sur votre routeur et votre téléphone.</p>
+<h2>6. Sauvegardes</h2>
+<p>Sauvegarde dans un fichier : vous choisissez à chaque export de la protéger par un mot de passe (fichier chiffré, illisible sans lui, même pour nous) ou non. Le mot de passe est le même que le code de récupération des routeurs ; il est gardé chiffré sur votre téléphone, jamais transmis ; s'il est perdu, les sauvegardes sont définitivement illisibles. Sauvegarde sur vos routeurs : une copie chiffrée de vos données (tickets, ventes, profils, vendeurs, réglages) est placée sur vos propres routeurs pour retrouver vos données si vous changez de téléphone ; elle n'est envoyée ni à nous ni à un tiers. La licence, les mots de passe des routeurs et les réglages du téléphone n'en font pas partie.</p>
+<h2>7. Permissions Android</h2>
+<p>Internet et état du réseau : parler à vos routeurs, payer et vérifier la licence, vérifier les mises à jour. État du Wi-Fi : trouver l'adresse du routeur. Bluetooth : imprimer sur votre imprimante thermique (aucune donnée Bluetooth n'est envoyée). Notifications : vous prévenir de l'activation d'un ticket ou d'une synchronisation (vous pouvez les couper). Caméra : uniquement pour scanner un QR code d'invitation en mode vendeur (facultatif) ; aucune photo n'est prise ni gardée.</p>
+<h2>8. Sécurité</h2>
+<p>Les informations sensibles (identifiants des routeurs, licence, code de récupération) sont chiffrées avec l'Android Keystore. Les échanges avec notre serveur utilisent une connexion chiffrée (HTTPS) ; les licences sont signées pour qu'on ne puisse pas les falsifier. L'application contrôle sa propre signature et détecte des signes de falsification (débogueur, outil d'injection) uniquement sur le téléphone : si un signe est détecté, elle affiche un avertissement et l'enregistre dans son journal local, sans rien envoyer. Protégez votre téléphone par un code de verrouillage.</p>
+<h2>9. Mises à jour</h2>
+<p>Si une connexion est disponible, l'application consulte au plus une fois par jour un petit fichier public sur le site d'<bdi>AMI Informatique</bdi> pour savoir si une nouvelle version existe. Aucune donnée de votre compte, de vos ventes ou de vos routeurs n'y est envoyée. Vous restez libre de la télécharger, sauf si une version est signalée comme obligatoire.</p>
+<h2>10. Prestataires qui interviennent</h2>
+<p>Nous faisons appel à : FedaPay (paiement), Brevo (envoi des e-mails) et un hébergeur de serveurs cloud (DigitalOcean) pour notre serveur de licences et de relais. Ils ne traitent vos données que pour fournir ce service. Ils peuvent se trouver hors du Niger : vos données peuvent donc être traitées à l'étranger. Nous ne vendons ni ne louons vos données, et nous ne les partageons avec personne d'autre, sauf si la loi nous y oblige.</p>
+<h2>11. Ce que nous ne faisons pas</h2>
+<p>Pas de publicité. Pas de revente ni de partage de vos données à des tiers. Pas de pistage publicitaire ni d'outil d'analyse qui suit votre utilisation. Pas de compte à créer : l'application fonctionne sans inscription.</p>
+<h2>12. Conservation et suppression</h2>
+<p>Sur le téléphone : tout ce que l'application garde (routeurs, tickets, ventes, réglages, licence) y reste tant qu'elle est installée ; effacer les données de l'application, la désinstaller ou réinitialiser le téléphone l'efface définitivement. Sur notre serveur : nous gardons les données de paiement et de licence tant que la licence existe et pendant la durée exigée par les règles comptables et légales ; sur demande, nous supprimons ou rendons anonymes celles que la loi ne nous oblige pas à garder (supprimer votre e-mail peut empêcher un transfert futur de la licence). Les données de l'accès à distance sont supprimées sur demande ou à la fin de la licence.</p>
+<h2>13. Vos droits</h2>
+<p>Conformément à la loi nigérienne n° 2022-59 du 16 décembre 2022 relative à la protection des données à caractère personnel, vous pouvez demander l'accès à vos données, leur rectification, leur suppression ou vous opposer à leur traitement, en nous écrivant (voir « Contact »). Nous répondons dans un délai raisonnable. Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir l'autorité nigérienne de protection des données (HAPDP).</p>
+<h2>14. Enfants</h2>
+<p><bdi>AMI Ticket</bdi> est un outil professionnel destiné aux gérants et vendeurs de réseaux Wi-Fi ; il ne s'adresse pas aux enfants de moins de 13 ans.</p>
+<h2>15. Modifications</h2>
+<p>Cette politique peut évoluer (nouvelle fonction, changement de la loi). La date de dernière mise à jour figure en haut ; en cas de changement important, l'application vous le signale.</p>
+<h2>16. Contact</h2>
+<p>Pour toute question ou demande sur vos données : <bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> du <bdi>03/01/2021</bdi>) — WhatsApp / téléphone <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+<div data-lang-block="en" hidden>
+<h1>Privacy policy — <bdi>AMI Ticket</bdi></h1>
+<p class="legal-date">Last updated: December 9, 2026</p>
+<div class="legal-publisher"><p>Publisher: <strong>AMI Informatique</strong>, Maradi, Niger</p><p><span>WhatsApp: </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>E-mail: </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>In short</strong> — <bdi>AMI Ticket</bdi> manages your MikroTik routers from your phone. Your tickets, sales, reports and router passwords stay on your phone (and on your own routers). Our server is only involved to pay for, renew or transfer the licence, to check it from time to time, and for remote access if you turn it on. No advertising, no tracking, no resale of data.</p></blockquote>
+<h2>1. Who we are</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> of <bdi>03/01/2021</bdi>) publishes <bdi>AMI Ticket</bdi>, an app for selling Wi-Fi tickets on MikroTik routers. This page explains what data the app processes, why, and what your rights are.</p>
+<h2>2. Data kept only on your phone</h2>
+<p>Tickets, sellers, sales, reports and profiles are stored on your phone, never on our server. The app also keeps, encrypted on the device (Android Keystore): the login credentials for your MikroTik routers; the activated licence code; a device code that ties the licence to this phone; the backup recovery code. For sellers, the owner creates a limited account and an access code on his router, kept encrypted on his phone.</p>
+<h2>3. What our server receives</h2>
+<p>Our server only receives data in these cases:</p>
+<ul><li><strong>Online payment of the licence</strong>: When you pay online, the app sends our server: your e-mail address (required), your phone number (optional), the chosen plan, the amount, a payment reference and your device's technical code (16 characters computed from an Android identifier; it contains neither your name nor your number). Payment is made on the secure page of our provider FedaPay (<bdi>Visa/Mastercard</bdi> card or Airtel Money): we neither see nor keep your card number, your PIN or your mobile money account; FedaPay only tells us whether the payment succeeded. We keep your e-mail address, the reference, the amount, the date and the licence issued.</li><li><strong>Licence check</strong>: At most every 60 days (with 14 days of grace), when a connection is available, the app sends our server a technical licence identifier (a fingerprint of the code, which contains neither name nor e-mail). The server simply replies whether the licence is valid or has been deactivated (transfer, refund, blocking). As with any internet access, the IP address of your connection is visible to our server. An internet outage never blocks the app.</li><li><strong>Transfer of the licence to another phone</strong>: To transfer, the app sends your e-mail address, the old licence code and the new phone's technical code. We e-mail you a 6-digit code to enter to confirm. Transfers are limited to 3 per year.</li><li><strong>E-mails sent</strong>: We e-mail you your licence after payment and the transfer confirmation codes, through our e-mail sending provider (Brevo). No advertising e-mail is sent.</li></ul>
+<h2>4. Remote access (optional, <bdi>AMI Ticket</bdi> only)</h2>
+<p>If you turn on remote access, the router is registered on our relay server: we keep its technical name, the secure tunnel keys (WireGuard or <bdi>L2TP/IPsec</bdi>) created for it, your licence identifier and the relay port assigned to it. When you manage the router remotely, the connection goes through our server, which only relays it: we record neither your tickets, nor your sales, nor the content of the exchanges. The MikroTik username and password pass through the relay at the moment of connection: use a strong password and, if possible, the encrypted connection (<bdi>API-SSL</bdi>). The relay ports can be reached from the internet; the server limits the number of attempts and temporarily blocks addresses that fail. You can ask at any time for a router to be removed from the server.</p>
+<h2>5. Free Wi-Fi (optional)</h2>
+<p>If you turn on free Wi-Fi access, the app only configures your own router (time slots and sites allowed without a ticket). These settings stay on your router and your phone.</p>
+<h2>6. Backups</h2>
+<p>Backup to a file: at each export you choose whether or not to protect it with a password (encrypted file, unreadable without it, even for us). The password is the same as the routers' recovery code; it is kept encrypted on your phone and never transmitted; if it is lost, the backups are permanently unreadable. Backup on your routers: an encrypted copy of your data (tickets, sales, profiles, sellers, settings) is placed on your own routers so you can recover your data if you change phones; it is sent neither to us nor to any third party. The licence, the router passwords and the phone settings are not part of it.</p>
+<h2>7. Android permissions</h2>
+<p>Internet and network state: talk to your routers, pay for and check the licence, check for updates. Wi-Fi state: find the router's address. Bluetooth: print on your thermal printer (no Bluetooth data is sent). Notifications: alert you when a ticket is activated or a sync happens (you can turn them off). Camera: only to scan an invitation QR code in seller mode (optional); no photo is taken or kept.</p>
+<h2>8. Security</h2>
+<p>Sensitive information (router credentials, licence, recovery code) is encrypted with the Android Keystore. Exchanges with our server use an encrypted connection (HTTPS); licences are signed so that they cannot be forged. The app checks its own signature and detects signs of tampering (debugger, injection tool) only on the phone: if a sign is detected, it shows a warning and records it in its local log, without sending anything. Protect your phone with a screen lock code.</p>
+<h2>9. Updates</h2>
+<p>If a connection is available, the app checks a small public file on the <bdi>AMI Informatique</bdi> website at most once a day to find out whether a new version exists. No data from your account, your sales or your routers is sent to it. You remain free to download it, unless a version is marked as mandatory.</p>
+<h2>10. Providers involved</h2>
+<p>We use: FedaPay (payment), Brevo (sending e-mails) and a cloud server host (DigitalOcean) for our licence and relay server. They only process your data to provide this service. They may be located outside Niger: your data may therefore be processed abroad. We neither sell nor rent your data, and we share it with no one else, unless the law requires us to.</p>
+<h2>11. What we do not do</h2>
+<p>No advertising. No resale or sharing of your data with third parties. No advertising tracking or analytics tool that follows your use. No account to create: the app works without signing up.</p>
+<h2>12. Retention and deletion</h2>
+<p>On the phone: everything the app keeps (routers, tickets, sales, settings, licence) stays there as long as it is installed; clearing the app's data, uninstalling it or resetting the phone erases it permanently. On our server: we keep payment and licence data as long as the licence exists and for the period required by accounting and legal rules; on request, we delete or anonymise the data the law does not require us to keep (deleting your e-mail address may prevent a future transfer of the licence). Remote access data is deleted on request or when the licence ends.</p>
+<h2>13. Your rights</h2>
+<p>In accordance with Nigerien law no. 2022-59 of 16 December 2022 on the protection of personal data, you can request access to your data, its correction or its deletion, or object to its processing, by writing to us (see "Contact"). We reply within a reasonable time. If you believe your rights are not being respected, you can refer the matter to the Nigerien data protection authority (HAPDP).</p>
+<h2>14. Children</h2>
+<p><bdi>AMI Ticket</bdi> is a professional tool intended for managers and sellers of Wi-Fi networks; it is not intended for children under 13.</p>
+<h2>15. Changes</h2>
+<p>This policy may change (new feature, change in the law). The date of the last update appears at the top; in the event of an important change, the app will let you know.</p>
+<h2>16. Contact</h2>
+<p>For any question or request about your data: <bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> of <bdi>03/01/2021</bdi>) — WhatsApp / phone <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+<div data-lang-block="ar" hidden dir="rtl">
+<h1>سياسة الخصوصية — <bdi>AMI Ticket</bdi></h1>
+<p class="legal-date">آخر تحديث: 9 ديسمبر 2026</p>
+<div class="legal-publisher"><p>الناشر: <strong>AMI Informatique</strong>، مارادي، النيجر</p><p><span>واتساب: </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>البريد الإلكتروني: </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>باختصار</strong> — يتيح لكم <bdi>AMI Ticket</bdi> إدارة أجهزة التوجيه MikroTik من هاتفكم. تبقى تذاكركم ومبيعاتكم وتقاريركم وكلمات مرور أجهزة التوجيه على هاتفكم (وعلى أجهزة التوجيه الخاصة بكم). لا يتدخّل خادمنا إلا للدفع أو تجديد الترخيص أو نقله، وللتحقق منه من حين لآخر، وللوصول عن بُعد إذا قمتم بتفعيله. لا إعلانات، ولا تتبّع، ولا بيع للبيانات.</p></blockquote>
+<h2>1. من نحن</h2>
+<p>تقوم <bdi>AMI Informatique</bdi>، مارادي، سابون غاري، شارع <bdi>SGI 09</bdi>، النيجر (السجل التجاري <bdi>RCCM NE/MAR/2021/A/041</bdi> بتاريخ <bdi>03/01/2021</bdi>) بنشر تطبيق <bdi>AMI Ticket</bdi>، وهو تطبيق لبيع تذاكر الواي فاي على أجهزة التوجيه MikroTik. توضح هذه الصفحة البيانات التي يعالجها التطبيق، ولماذا، وما هي حقوقكم.</p>
+<h2>2. بيانات تُحفظ على هاتفكم فقط</h2>
+<p>تُخزَّن التذاكر والبائعون والمبيعات والتقارير والملفات الشخصية (البروفايلات) على هاتفكم، ولا تُخزَّن أبداً على خادمنا. ويحفظ التطبيق أيضاً، مشفّرةً على الجهاز (Android Keystore): بيانات الدخول إلى أجهزة التوجيه MikroTik الخاصة بكم؛ ورمز الترخيص المفعَّل؛ ورمز جهاز يربط الترخيص بهذا الهاتف؛ ورمز استرجاع النسخ الاحتياطية. وبالنسبة للبائعين، يُنشئ المالك على جهاز التوجيه الخاص به حساباً محدود الصلاحيات ورمز دخول، يُحفظان مشفّرين على هاتفه.</p>
+<h2>3. ما يتلقاه خادمنا</h2>
+<p>لا يتلقى خادمنا بيانات إلا في الحالات التالية:</p>
+<ul><li><strong>الدفع الإلكتروني للترخيص</strong>: عند الدفع عبر الإنترنت، يرسل التطبيق إلى خادمنا: بريدكم الإلكتروني (إلزامي)، ورقم هاتفكم (اختياري)، والباقة المختارة، والمبلغ، ومرجع الدفع، والرمز التقني لجهازكم (16 حرفاً محسوبة من معرّف أندرويد؛ لا يحتوي على اسمكم ولا على رقمكم). يتم الدفع على الصفحة الآمنة لمزوّدنا FedaPay (بطاقة <bdi>Visa/Mastercard</bdi> أو Airtel Money): لا نرى ولا نحتفظ برقم بطاقتكم ولا برمزكم السري ولا بحسابكم للدفع عبر الهاتف؛ ويكتفي FedaPay بإبلاغنا بنجاح الدفع أو عدمه. نحتفظ ببريدكم الإلكتروني والمرجع والمبلغ والتاريخ والترخيص الصادر.</li><li><strong>التحقق من الترخيص</strong>: مرة كل 60 يوماً على الأكثر (مع مهلة تسامح مدتها 14 يوماً)، وعند توفّر اتصال، يرسل التطبيق إلى خادمنا معرّفاً تقنياً للترخيص (بصمة للرمز لا تحتوي على اسم ولا على بريد إلكتروني). ويكتفي الخادم بالرد بما إذا كان الترخيص صالحاً أو أنه أُلغي (نقل، استرداد، حظر). وكما هو الحال مع أي اتصال بالإنترنت، يكون عنوان IP الخاص باتصالكم مرئياً لخادمنا. انقطاع الإنترنت لا يوقف التطبيق أبداً.</li><li><strong>نقل الترخيص إلى هاتف آخر</strong>: للنقل، يرسل التطبيق بريدكم الإلكتروني ورمز الترخيص القديم والرمز التقني للهاتف الجديد. ونرسل إليكم عبر البريد الإلكتروني رمزاً من 6 أرقام لإدخاله للتأكيد. عمليات النقل محدودة بـ 3 مرات في السنة.</li><li><strong>الرسائل الإلكترونية المرسَلة</strong>: نرسل إليكم عبر البريد الإلكتروني ترخيصكم بعد الدفع ورموز تأكيد النقل، عن طريق مزوّد خدمة إرسال البريد الإلكتروني الخاص بنا (Brevo). لا تُرسَل أي رسائل إعلانية.</li></ul>
+<h2>4. الوصول عن بُعد (اختياري، <bdi>AMI Ticket</bdi> فقط)</h2>
+<p>إذا فعّلتم الوصول عن بُعد، يُسجَّل جهاز التوجيه على خادم الترحيل الخاص بنا: نحتفظ باسمه التقني، ومفاتيح النفق الآمن (WireGuard أو <bdi>L2TP/IPsec</bdi>) التي أُنشئت له، ومعرّف ترخيصكم، ومنفذ الترحيل المخصَّص له. عندما تديرون جهاز التوجيه عن بُعد، يمرّ الاتصال عبر خادمنا الذي يكتفي بترحيله: لا نسجّل تذاكركم ولا مبيعاتكم ولا محتوى المبادلات. يمرّ اسم المستخدم وكلمة المرور الخاصين بـ MikroTik عبر خادم الترحيل لحظة الاتصال: استخدموا كلمة مرور قوية، والاتصال المشفّر (<bdi>API-SSL</bdi>) إن أمكن. منافذ الترحيل قابلة للوصول من الإنترنت؛ ويحدّ الخادم من عدد المحاولات ويحظر مؤقتاً العناوين التي تفشل. يمكنكم في أي وقت طلب إزالة جهاز توجيه من الخادم.</p>
+<h2>5. واي فاي مجاني (اختياري)</h2>
+<p>إذا فعّلتم الوصول المجاني إلى الواي فاي، فإن التطبيق يضبط جهاز التوجيه الخاص بكم فقط (الفترات الزمنية والمواقع المسموح بها دون تذكرة). وتبقى هذه الإعدادات على جهاز التوجيه وعلى هاتفكم.</p>
+<h2>6. النسخ الاحتياطية</h2>
+<p>النسخ الاحتياطي في ملف: تختارون عند كل تصدير حمايته بكلمة مرور (ملف مشفّر لا يمكن قراءته دونها، حتى من طرفنا) أو عدم حمايته. كلمة المرور هي نفسها رمز استرجاع أجهزة التوجيه؛ وتُحفظ مشفّرة على هاتفكم ولا تُرسَل أبداً؛ وإذا فُقدت تصبح النسخ الاحتياطية غير قابلة للقراءة نهائياً. النسخ الاحتياطي على أجهزة التوجيه الخاصة بكم: تُوضع نسخة مشفّرة من بياناتكم (التذاكر، المبيعات، البروفايلات، البائعون، الإعدادات) على أجهزة التوجيه الخاصة بكم لاسترجاع بياناتكم إذا غيّرتم الهاتف؛ ولا تُرسَل إلينا ولا إلى أي طرف ثالث. ولا تشمل الترخيصَ ولا كلمات مرور أجهزة التوجيه ولا إعدادات الهاتف.</p>
+<h2>7. أذونات أندرويد</h2>
+<p>الإنترنت وحالة الشبكة: للتواصل مع أجهزة التوجيه، ودفع الترخيص والتحقق منه، والتحقق من التحديثات. حالة الواي فاي: لإيجاد عنوان جهاز التوجيه. البلوتوث: للطباعة على طابعتكم الحرارية (لا تُرسَل أي بيانات عبر البلوتوث). الإشعارات: لتنبيهكم بتفعيل تذكرة أو بمزامنة (يمكنكم إيقافها). الكاميرا: فقط لمسح رمز QR للدعوة في وضع البائع (اختياري)؛ لا تُلتقط أي صورة ولا تُحفظ.</p>
+<h2>8. الأمان</h2>
+<p>تُشفَّر المعلومات الحساسة (بيانات دخول أجهزة التوجيه، الترخيص، رمز الاسترجاع) باستخدام Android Keystore. تستخدم المبادلات مع خادمنا اتصالاً مشفّراً (HTTPS)؛ والتراخيص موقّعة حتى لا يمكن تزويرها. يتحقق التطبيق من توقيعه الخاص ويكشف علامات التلاعب (مصحّح أخطاء، أداة حقن) على الهاتف فقط: إذا اكتُشفت علامة، يعرض تحذيراً ويسجّله في سجلّه المحلي دون إرسال أي شيء. احموا هاتفكم برمز قفل.</p>
+<h2>9. التحديثات</h2>
+<p>إذا توفّر اتصال، يطّلع التطبيق مرة واحدة في اليوم على الأكثر على ملف عام صغير في موقع <bdi>AMI Informatique</bdi> لمعرفة ما إذا كان هناك إصدار جديد. لا تُرسَل إليه أي بيانات عن حسابكم أو مبيعاتكم أو أجهزة التوجيه الخاصة بكم. وتبقون أحراراً في تنزيله، إلا إذا أُشير إلى أن الإصدار إلزامي.</p>
+<h2>10. مزوّدو الخدمات المتدخّلون</h2>
+<p>نستعين بـ: FedaPay (الدفع)، وBrevo (إرسال الرسائل الإلكترونية)، ومستضيف خوادم سحابية (DigitalOcean) لخادم التراخيص والترحيل الخاص بنا. ولا يعالجون بياناتكم إلا لتقديم هذه الخدمة. وقد يكونون خارج النيجر: لذا قد تُعالَج بياناتكم في الخارج. لا نبيع بياناتكم ولا نؤجّرها، ولا نشاركها مع أي جهة أخرى، إلا إذا ألزمنا القانون بذلك.</p>
+<h2>11. ما لا نقوم به</h2>
+<p>لا إعلانات. لا بيع لبياناتكم ولا مشاركتها مع أطراف ثالثة. لا تتبّع إعلاني ولا أداة تحليل تتابع استخدامكم. لا حاجة لإنشاء حساب: يعمل التطبيق دون تسجيل.</p>
+<h2>12. الاحتفاظ بالبيانات وحذفها</h2>
+<p>على الهاتف: كل ما يحتفظ به التطبيق (أجهزة التوجيه، التذاكر، المبيعات، الإعدادات، الترخيص) يبقى عليه ما دام مثبّتاً؛ ومسح بيانات التطبيق أو إلغاء تثبيته أو إعادة ضبط الهاتف يحذفها نهائياً. على خادمنا: نحتفظ ببيانات الدفع والترخيص ما دام الترخيص قائماً وطوال المدة التي تفرضها القواعد المحاسبية والقانونية؛ وعند الطلب، نحذف أو نُخفي هوية البيانات التي لا يُلزمنا القانون بالاحتفاظ بها (حذف بريدكم الإلكتروني قد يمنع نقل الترخيص مستقبلاً). وتُحذف بيانات الوصول عن بُعد عند الطلب أو عند انتهاء الترخيص.</p>
+<h2>13. حقوقكم</h2>
+<p>وفقاً للقانون النيجري رقم 2022-59 المؤرخ في 16 ديسمبر 2022 المتعلق بحماية البيانات ذات الطابع الشخصي، يمكنكم طلب الاطلاع على بياناتكم أو تصحيحها أو حذفها أو الاعتراض على معالجتها، بمراسلتنا (انظر «التواصل»). ونرد في أجل معقول. وإذا رأيتم أن حقوقكم غير محترمة، يمكنكم اللجوء إلى السلطة النيجرية لحماية البيانات (HAPDP).</p>
+<h2>14. الأطفال</h2>
+<p><bdi>AMI Ticket</bdi> أداة مهنية موجّهة لمسيّري شبكات الواي فاي وبائعيها؛ وهي غير موجّهة للأطفال دون سن 13 عاماً.</p>
+<h2>15. التعديلات</h2>
+<p>قد تتغيّر هذه السياسة (ميزة جديدة، تغيّر في القانون). يظهر تاريخ آخر تحديث في الأعلى؛ وفي حال حدوث تغيير مهم، سيُعلمكم التطبيق بذلك.</p>
+<h2>16. التواصل</h2>
+<p>لأي سؤال أو طلب بخصوص بياناتكم: <bdi>AMI Informatique</bdi>، مارادي، سابون غاري، شارع <bdi>SGI 09</bdi>، النيجر (السجل التجاري <bdi>RCCM NE/MAR/2021/A/041</bdi> بتاريخ <bdi>03/01/2021</bdi>) — واتساب / هاتف <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — البريد الإلكتروني <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+      </section>
+      <section data-pol-app="ami-vendeur" hidden>
+<div data-lang-block="fr">
+<h1>Politique de confidentialité — <bdi>AMI Vendeur</bdi></h1>
+<p class="legal-date">Dernière mise à jour : 9 décembre 2026</p>
+<div class="legal-publisher"><p>Éditeur : <strong>AMI Informatique</strong>, Maradi, Niger</p><p><span>WhatsApp : </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>E-mail : </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>En bref</strong> — <bdi>AMI Vendeur</bdi> permet à un vendeur de retrouver un ticket, libérer l'appareil d'un client et suivre ses ventes sur le routeur MikroTik de son propriétaire. Vos ventes et vos accès restent sur votre téléphone et sur ce routeur. Notre serveur n'intervient que pour payer, renouveler ou transférer la licence, et la vérifier de temps en temps. Pas de publicité, pas de pistage, pas de revente de données.</p></blockquote>
+<h2>1. Qui nous sommes</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> du <bdi>03/01/2021</bdi>) édite <bdi>AMI Vendeur</bdi>, l'application des vendeurs qui travaillent avec <bdi>AMI Ticket</bdi>. Cette page explique quelles données l'application traite, pourquoi, et quels sont vos droits.</p>
+<h2>2. Données gardées uniquement sur votre téléphone</h2>
+<p>Les accès au routeur reçus du propriétaire (adresse, compte du vendeur, code d'accès), chiffrés avec le coffre sécurisé d'Android ; vos ventes (code, forfait, prix et heure de chaque ticket vendu) pour calculer vos totaux et votre commission ; vos réglages (PIN du routeur et mot de passe de l'application gardés sous forme d'empreinte, jamais en clair ; taux de commission ; état de la licence). Ces données ne sont pas sauvegardées dans le cloud : la sauvegarde automatique d'Android est désactivée pour cette application.</p>
+<h2>3. Ce que l'application lit sur le routeur</h2>
+<p>Elle se connecte uniquement au routeur de votre propriétaire, sur le Wi-Fi local, pour lire les tickets qui vous sont attribués et libérer l'appareil d'un ticket. Elle ne modifie rien d'autre et ne lit pas les données personnelles des clients du Wi-Fi.</p>
+<h2>4. Ce que notre serveur reçoit</h2>
+<p>Notre serveur ne reçoit des données que dans ces cas :</p>
+<ul><li><strong>Paiement en ligne de la licence</strong> : Quand vous payez en ligne, l'application envoie à notre serveur : votre e-mail (obligatoire), votre téléphone (facultatif), la formule choisie, le montant, une référence de paiement et le code technique de votre appareil (16 caractères calculés à partir d'un identifiant Android ; il ne contient ni votre nom ni votre numéro). Le paiement se fait sur la page sécurisée de notre prestataire FedaPay (carte <bdi>Visa/Mastercard</bdi> ou Airtel Money) : nous ne voyons ni ne gardons votre numéro de carte, votre code secret ou votre compte mobile ; FedaPay nous indique seulement si le paiement est réussi. Nous gardons votre e-mail, la référence, le montant, la date et la licence délivrée.</li><li><strong>Vérification de la licence</strong> : Au plus tous les 60 jours (avec 14 jours de tolérance), quand une connexion existe, l'application envoie à notre serveur un identifiant technique de licence (une empreinte du code, qui ne contient ni nom ni e-mail). Le serveur répond simplement si la licence est valable ou a été désactivée (transfert, remboursement, blocage). Comme pour tout accès à internet, l'adresse IP de votre connexion est visible par notre serveur. Une panne d'internet ne bloque jamais l'application.</li><li><strong>Transfert de la licence vers un autre téléphone</strong> : Pour transférer, l'application envoie votre e-mail, le code de l'ancienne licence et le code technique du nouveau téléphone. Nous vous envoyons par e-mail un code à 6 chiffres à saisir pour confirmer. Les transferts sont limités à 3 par an.</li><li><strong>E-mails envoyés</strong> : Nous envoyons par e-mail votre licence après paiement et les codes de confirmation de transfert, par l'intermédiaire de notre prestataire d'envoi d'e-mails (Brevo). Aucun e-mail publicitaire n'est envoyé.</li></ul>
+<h2>5. Permissions Android</h2>
+<p>Internet et état du réseau : parler au routeur du réseau local, payer et vérifier la licence, vérifier les mises à jour (aucun ticket ni mot de passe de routeur n'est envoyé sur internet). État du Wi-Fi : trouver l'adresse du routeur. Caméra : uniquement pour lire le QR code d'invitation du propriétaire (facultatif : vous pouvez saisir l'adresse à la place) ; aucune photo n'est prise ni gardée.</p>
+<h2>6. Sécurité</h2>
+<p>Mot de passe du routeur chiffré ; PIN et mot de passe d'application gardés sous forme d'empreinte, avec une attente après plusieurs erreurs ; échanges avec notre serveur chiffrés (HTTPS) ; licences signées ; vérification de l'authenticité de l'application. Aucune protection n'est parfaite : gardez votre téléphone verrouillé.</p>
+<h2>7. Mises à jour</h2>
+<p>Si une connexion est disponible, l'application consulte un petit fichier public sur le site d'<bdi>AMI Informatique</bdi> pour savoir si une nouvelle version existe. Aucune donnée de vos ventes ou de vos accès n'y est envoyée.</p>
+<h2>8. Prestataires qui interviennent</h2>
+<p>Nous faisons appel à : FedaPay (paiement), Brevo (envoi des e-mails) et un hébergeur de serveurs cloud (DigitalOcean) pour notre serveur de licences et de relais. Ils ne traitent vos données que pour fournir ce service. Ils peuvent se trouver hors du Niger : vos données peuvent donc être traitées à l'étranger. Nous ne vendons ni ne louons vos données, et nous ne les partageons avec personne d'autre, sauf si la loi nous y oblige.</p>
+<h2>9. Ce que nous ne faisons pas</h2>
+<p>Pas de publicité. Pas de revente ni de partage de vos données à des tiers. Pas de pistage publicitaire ni d'outil d'analyse qui suit votre utilisation. Pas de compte à créer : l'application fonctionne sans inscription.</p>
+<h2>10. Conservation et suppression</h2>
+<p>Sur le téléphone : tout ce que l'application garde (routeurs, tickets, ventes, réglages, licence) y reste tant qu'elle est installée ; effacer les données de l'application, la désinstaller ou réinitialiser le téléphone l'efface définitivement. Sur notre serveur : nous gardons les données de paiement et de licence tant que la licence existe et pendant la durée exigée par les règles comptables et légales ; sur demande, nous supprimons ou rendons anonymes celles que la loi ne nous oblige pas à garder (supprimer votre e-mail peut empêcher un transfert futur de la licence). Les données de l'accès à distance sont supprimées sur demande ou à la fin de la licence.</p>
+<h2>11. Vos droits</h2>
+<p>Conformément à la loi nigérienne n° 2022-59 du 16 décembre 2022 relative à la protection des données à caractère personnel, vous pouvez demander l'accès à vos données, leur rectification, leur suppression ou vous opposer à leur traitement, en nous écrivant (voir « Contact »). Nous répondons dans un délai raisonnable. Si vous estimez que vos droits ne sont pas respectés, vous pouvez saisir l'autorité nigérienne de protection des données (HAPDP).</p>
+<h2>12. Enfants</h2>
+<p><bdi>AMI Vendeur</bdi> est un outil professionnel destiné aux gérants et vendeurs de réseaux Wi-Fi ; il ne s'adresse pas aux enfants de moins de 13 ans.</p>
+<h2>13. Modifications</h2>
+<p>Cette politique peut évoluer (nouvelle fonction, changement de la loi). La date de dernière mise à jour figure en haut ; en cas de changement important, l'application vous le signale.</p>
+<h2>14. Contact</h2>
+<p>Pour toute question ou demande sur vos données : <bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> du <bdi>03/01/2021</bdi>) — WhatsApp / téléphone <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+<div data-lang-block="en" hidden>
+<h1>Privacy policy — <bdi>AMI Vendeur</bdi></h1>
+<p class="legal-date">Last updated: December 9, 2026</p>
+<div class="legal-publisher"><p>Publisher: <strong>AMI Informatique</strong>, Maradi, Niger</p><p><span>WhatsApp: </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>E-mail: </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>In short</strong> — <bdi>AMI Vendeur</bdi> lets a seller look up a ticket, free a customer's device and track their sales on their owner's MikroTik router. Your sales and your access details stay on your phone and on that router. Our server is only involved to pay for, renew or transfer the licence, and to check it from time to time. No advertising, no tracking, no resale of data.</p></blockquote>
+<h2>1. Who we are</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> of <bdi>03/01/2021</bdi>) publishes <bdi>AMI Vendeur</bdi>, the app for sellers who work with <bdi>AMI Ticket</bdi>. This page explains what data the app processes, why, and what your rights are.</p>
+<h2>2. Data kept only on your phone</h2>
+<p>The router access details received from the owner (address, seller account, access code), encrypted with Android's secure vault; your sales (code, plan, price and time of each ticket sold) to calculate your totals and your commission; your settings (router PIN and app password kept as a fingerprint, never in plain text; commission rate; licence status). This data is not backed up to the cloud: Android's automatic backup is turned off for this app.</p>
+<h2>3. What the app reads on the router</h2>
+<p>It only connects to your owner's router, over the local Wi-Fi, to read the tickets assigned to you and to free a ticket's device. It changes nothing else and does not read the personal data of the Wi-Fi customers.</p>
+<h2>4. What our server receives</h2>
+<p>Our server only receives data in these cases:</p>
+<ul><li><strong>Online payment of the licence</strong>: When you pay online, the app sends our server: your e-mail address (required), your phone number (optional), the chosen plan, the amount, a payment reference and your device's technical code (16 characters computed from an Android identifier; it contains neither your name nor your number). Payment is made on the secure page of our provider FedaPay (<bdi>Visa/Mastercard</bdi> card or Airtel Money): we neither see nor keep your card number, your PIN or your mobile money account; FedaPay only tells us whether the payment succeeded. We keep your e-mail address, the reference, the amount, the date and the licence issued.</li><li><strong>Licence check</strong>: At most every 60 days (with 14 days of grace), when a connection is available, the app sends our server a technical licence identifier (a fingerprint of the code, which contains neither name nor e-mail). The server simply replies whether the licence is valid or has been deactivated (transfer, refund, blocking). As with any internet access, the IP address of your connection is visible to our server. An internet outage never blocks the app.</li><li><strong>Transfer of the licence to another phone</strong>: To transfer, the app sends your e-mail address, the old licence code and the new phone's technical code. We e-mail you a 6-digit code to enter to confirm. Transfers are limited to 3 per year.</li><li><strong>E-mails sent</strong>: We e-mail you your licence after payment and the transfer confirmation codes, through our e-mail sending provider (Brevo). No advertising e-mail is sent.</li></ul>
+<h2>5. Android permissions</h2>
+<p>Internet and network state: talk to the router on the local network, pay for and check the licence, check for updates (no ticket or router password is sent over the internet). Wi-Fi state: find the router's address. Camera: only to read the owner's invitation QR code (optional: you can type the address instead); no photo is taken or kept.</p>
+<h2>6. Security</h2>
+<p>Router password encrypted; PIN and app password kept as a fingerprint, with a waiting time after several mistakes; exchanges with our server encrypted (HTTPS); licences signed; check of the app's authenticity. No protection is perfect: keep your phone locked.</p>
+<h2>7. Updates</h2>
+<p>If a connection is available, the app checks a small public file on the <bdi>AMI Informatique</bdi> website to find out whether a new version exists. No data about your sales or your access details is sent to it.</p>
+<h2>8. Providers involved</h2>
+<p>We use: FedaPay (payment), Brevo (sending e-mails) and a cloud server host (DigitalOcean) for our licence and relay server. They only process your data to provide this service. They may be located outside Niger: your data may therefore be processed abroad. We neither sell nor rent your data, and we share it with no one else, unless the law requires us to.</p>
+<h2>9. What we do not do</h2>
+<p>No advertising. No resale or sharing of your data with third parties. No advertising tracking or analytics tool that follows your use. No account to create: the app works without signing up.</p>
+<h2>10. Retention and deletion</h2>
+<p>On the phone: everything the app keeps (routers, tickets, sales, settings, licence) stays there as long as it is installed; clearing the app's data, uninstalling it or resetting the phone erases it permanently. On our server: we keep payment and licence data as long as the licence exists and for the period required by accounting and legal rules; on request, we delete or anonymise the data the law does not require us to keep (deleting your e-mail address may prevent a future transfer of the licence). Remote access data is deleted on request or when the licence ends.</p>
+<h2>11. Your rights</h2>
+<p>In accordance with Nigerien law no. 2022-59 of 16 December 2022 on the protection of personal data, you can request access to your data, its correction or its deletion, or object to its processing, by writing to us (see "Contact"). We reply within a reasonable time. If you believe your rights are not being respected, you can refer the matter to the Nigerien data protection authority (HAPDP).</p>
+<h2>12. Children</h2>
+<p><bdi>AMI Vendeur</bdi> is a professional tool intended for managers and sellers of Wi-Fi networks; it is not intended for children under 13.</p>
+<h2>13. Changes</h2>
+<p>This policy may change (new feature, change in the law). The date of the last update appears at the top; in the event of an important change, the app will let you know.</p>
+<h2>14. Contact</h2>
+<p>For any question or request about your data: <bdi>AMI Informatique</bdi>, Maradi, Sabon Gari, Rue <bdi>SGI 09</bdi>, Niger (<bdi>RCCM NE/MAR/2021/A/041</bdi> of <bdi>03/01/2021</bdi>) — WhatsApp / phone <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+<div data-lang-block="ar" hidden dir="rtl">
+<h1>سياسة الخصوصية — <bdi>AMI Vendeur</bdi></h1>
+<p class="legal-date">آخر تحديث: 9 ديسمبر 2026</p>
+<div class="legal-publisher"><p>الناشر: <strong>AMI Informatique</strong>، مارادي، النيجر</p><p><span>واتساب: </span><a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> · <span>البريد الإلكتروني: </span><a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p></div>
+<blockquote><p><strong>باختصار</strong> — يتيح <bdi>AMI Vendeur</bdi> للبائع البحث عن تذكرة، وتحرير جهاز أحد الزبائن، ومتابعة مبيعاته على جهاز التوجيه MikroTik الخاص بمالكه. تبقى مبيعاتكم وبيانات وصولكم على هاتفكم وعلى جهاز التوجيه هذا. لا يتدخّل خادمنا إلا للدفع أو تجديد الترخيص أو نقله، وللتحقق منه من حين لآخر. لا إعلانات، ولا تتبّع، ولا بيع للبيانات.</p></blockquote>
+<h2>1. من نحن</h2>
+<p>تقوم <bdi>AMI Informatique</bdi>، مارادي، سابون غاري، شارع <bdi>SGI 09</bdi>، النيجر (السجل التجاري <bdi>RCCM NE/MAR/2021/A/041</bdi> بتاريخ <bdi>03/01/2021</bdi>) بنشر تطبيق <bdi>AMI Vendeur</bdi>، تطبيق البائعين الذين يعملون مع <bdi>AMI Ticket</bdi>. توضح هذه الصفحة البيانات التي يعالجها التطبيق، ولماذا، وما هي حقوقكم.</p>
+<h2>2. بيانات تُحفظ على هاتفكم فقط</h2>
+<p>بيانات الوصول إلى جهاز التوجيه التي تلقيتموها من المالك (العنوان، حساب البائع، رمز الدخول)، مشفّرةً بالخزنة الآمنة لأندرويد؛ ومبيعاتكم (رمز كل تذكرة مَبيعة وباقتها وسعرها ووقتها) لحساب مجاميعكم وعمولتكم؛ وإعداداتكم (رمز PIN لجهاز التوجيه وكلمة مرور التطبيق محفوظان على شكل بصمة، وليس كنص واضح أبداً؛ ونسبة العمولة؛ وحالة الترخيص). لا تُنسخ هذه البيانات احتياطياً على السحابة: النسخ الاحتياطي التلقائي لأندرويد معطّل لهذا التطبيق.</p>
+<h2>3. ما يقرؤه التطبيق على جهاز التوجيه</h2>
+<p>يتصل التطبيق فقط بجهاز التوجيه الخاص بمالككم، عبر الواي فاي المحلي، لقراءة التذاكر المخصّصة لكم وتحرير الجهاز المرتبط بتذكرة. ولا يغيّر أي شيء آخر، ولا يقرأ البيانات الشخصية لزبائن الواي فاي.</p>
+<h2>4. ما يتلقاه خادمنا</h2>
+<p>لا يتلقى خادمنا بيانات إلا في الحالات التالية:</p>
+<ul><li><strong>الدفع الإلكتروني للترخيص</strong>: عند الدفع عبر الإنترنت، يرسل التطبيق إلى خادمنا: بريدكم الإلكتروني (إلزامي)، ورقم هاتفكم (اختياري)، والباقة المختارة، والمبلغ، ومرجع الدفع، والرمز التقني لجهازكم (16 حرفاً محسوبة من معرّف أندرويد؛ لا يحتوي على اسمكم ولا على رقمكم). يتم الدفع على الصفحة الآمنة لمزوّدنا FedaPay (بطاقة <bdi>Visa/Mastercard</bdi> أو Airtel Money): لا نرى ولا نحتفظ برقم بطاقتكم ولا برمزكم السري ولا بحسابكم للدفع عبر الهاتف؛ ويكتفي FedaPay بإبلاغنا بنجاح الدفع أو عدمه. نحتفظ ببريدكم الإلكتروني والمرجع والمبلغ والتاريخ والترخيص الصادر.</li><li><strong>التحقق من الترخيص</strong>: مرة كل 60 يوماً على الأكثر (مع مهلة تسامح مدتها 14 يوماً)، وعند توفّر اتصال، يرسل التطبيق إلى خادمنا معرّفاً تقنياً للترخيص (بصمة للرمز لا تحتوي على اسم ولا على بريد إلكتروني). ويكتفي الخادم بالرد بما إذا كان الترخيص صالحاً أو أنه أُلغي (نقل، استرداد، حظر). وكما هو الحال مع أي اتصال بالإنترنت، يكون عنوان IP الخاص باتصالكم مرئياً لخادمنا. انقطاع الإنترنت لا يوقف التطبيق أبداً.</li><li><strong>نقل الترخيص إلى هاتف آخر</strong>: للنقل، يرسل التطبيق بريدكم الإلكتروني ورمز الترخيص القديم والرمز التقني للهاتف الجديد. ونرسل إليكم عبر البريد الإلكتروني رمزاً من 6 أرقام لإدخاله للتأكيد. عمليات النقل محدودة بـ 3 مرات في السنة.</li><li><strong>الرسائل الإلكترونية المرسَلة</strong>: نرسل إليكم عبر البريد الإلكتروني ترخيصكم بعد الدفع ورموز تأكيد النقل، عن طريق مزوّد خدمة إرسال البريد الإلكتروني الخاص بنا (Brevo). لا تُرسَل أي رسائل إعلانية.</li></ul>
+<h2>5. أذونات أندرويد</h2>
+<p>الإنترنت وحالة الشبكة: للتواصل مع جهاز التوجيه في الشبكة المحلية، ودفع الترخيص والتحقق منه، والتحقق من التحديثات (لا تُرسَل أي تذكرة ولا أي كلمة مرور لجهاز التوجيه عبر الإنترنت). حالة الواي فاي: لإيجاد عنوان جهاز التوجيه. الكاميرا: فقط لقراءة رمز QR للدعوة الصادر عن المالك (اختياري: يمكنكم كتابة العنوان بدلاً من ذلك)؛ لا تُلتقط أي صورة ولا تُحفظ.</p>
+<h2>6. الأمان</h2>
+<p>كلمة مرور جهاز التوجيه مشفّرة؛ ورمز PIN وكلمة مرور التطبيق محفوظان على شكل بصمة، مع فترة انتظار بعد عدة أخطاء؛ والمبادلات مع خادمنا مشفّرة (HTTPS)؛ والتراخيص موقّعة؛ والتحقق من أصالة التطبيق. لا توجد حماية كاملة: أبقوا هاتفكم مقفلاً.</p>
+<h2>7. التحديثات</h2>
+<p>إذا توفّر اتصال، يطّلع التطبيق على ملف عام صغير في موقع <bdi>AMI Informatique</bdi> لمعرفة ما إذا كان هناك إصدار جديد. لا تُرسَل إليه أي بيانات عن مبيعاتكم أو بيانات وصولكم.</p>
+<h2>8. مزوّدو الخدمات المتدخّلون</h2>
+<p>نستعين بـ: FedaPay (الدفع)، وBrevo (إرسال الرسائل الإلكترونية)، ومستضيف خوادم سحابية (DigitalOcean) لخادم التراخيص والترحيل الخاص بنا. ولا يعالجون بياناتكم إلا لتقديم هذه الخدمة. وقد يكونون خارج النيجر: لذا قد تُعالَج بياناتكم في الخارج. لا نبيع بياناتكم ولا نؤجّرها، ولا نشاركها مع أي جهة أخرى، إلا إذا ألزمنا القانون بذلك.</p>
+<h2>9. ما لا نقوم به</h2>
+<p>لا إعلانات. لا بيع لبياناتكم ولا مشاركتها مع أطراف ثالثة. لا تتبّع إعلاني ولا أداة تحليل تتابع استخدامكم. لا حاجة لإنشاء حساب: يعمل التطبيق دون تسجيل.</p>
+<h2>10. الاحتفاظ بالبيانات وحذفها</h2>
+<p>على الهاتف: كل ما يحتفظ به التطبيق (أجهزة التوجيه، التذاكر، المبيعات، الإعدادات، الترخيص) يبقى عليه ما دام مثبّتاً؛ ومسح بيانات التطبيق أو إلغاء تثبيته أو إعادة ضبط الهاتف يحذفها نهائياً. على خادمنا: نحتفظ ببيانات الدفع والترخيص ما دام الترخيص قائماً وطوال المدة التي تفرضها القواعد المحاسبية والقانونية؛ وعند الطلب، نحذف أو نُخفي هوية البيانات التي لا يُلزمنا القانون بالاحتفاظ بها (حذف بريدكم الإلكتروني قد يمنع نقل الترخيص مستقبلاً). وتُحذف بيانات الوصول عن بُعد عند الطلب أو عند انتهاء الترخيص.</p>
+<h2>11. حقوقكم</h2>
+<p>وفقاً للقانون النيجري رقم 2022-59 المؤرخ في 16 ديسمبر 2022 المتعلق بحماية البيانات ذات الطابع الشخصي، يمكنكم طلب الاطلاع على بياناتكم أو تصحيحها أو حذفها أو الاعتراض على معالجتها، بمراسلتنا (انظر «التواصل»). ونرد في أجل معقول. وإذا رأيتم أن حقوقكم غير محترمة، يمكنكم اللجوء إلى السلطة النيجرية لحماية البيانات (HAPDP).</p>
+<h2>12. الأطفال</h2>
+<p><bdi>AMI Vendeur</bdi> أداة مهنية موجّهة لمسيّري شبكات الواي فاي وبائعيها؛ وهي غير موجّهة للأطفال دون سن 13 عاماً.</p>
+<h2>13. التعديلات</h2>
+<p>قد تتغيّر هذه السياسة (ميزة جديدة، تغيّر في القانون). يظهر تاريخ آخر تحديث في الأعلى؛ وفي حال حدوث تغيير مهم، سيُعلمكم التطبيق بذلك.</p>
+<h2>14. التواصل</h2>
+<p>لأي سؤال أو طلب بخصوص بياناتكم: <bdi>AMI Informatique</bdi>، مارادي، سابون غاري، شارع <bdi>SGI 09</bdi>، النيجر (السجل التجاري <bdi>RCCM NE/MAR/2021/A/041</bdi> بتاريخ <bdi>03/01/2021</bdi>) — واتساب / هاتف <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — البريد الإلكتروني <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a>.</p>
+</div>
+      </section>
       <h1 id="pol-title" data-i18n="priv.siteTitle">Politique de confidentialité</h1>
       <p class="legal-date" id="pol-date"></p>
       <div id="pol-body"></div>
@@ -57,6 +285,7 @@
     <div class="container footer-inner">
       <p class="footer-brand"><span class="brand-ami">AMI</span> Informatique</p>
       <p class="footer-copy">© <span id="year">2026</span> AMI Informatique · <span data-i18n="footer.city">Maradi, Niger</span></p>
+      <nav class="footer-links" data-i18n-attr="aria-label:footer.legal" aria-label="Informations légales"><a href="confidentialite.html" data-i18n="footer.privacy">Politique de confidentialité</a><a href="conditions-utilisation.html" data-i18n="footer.terms">Conditions d'utilisation</a><a href="conditions-paiement.html" data-i18n="footer.payment">Conditions de paiement</a><a href="supprimer-mes-donnees.html" data-i18n="footer.delete">Supprimer mes données</a></nav>
     </div>
   </footer>
 
@@ -65,12 +294,12 @@
   <script src="js/apps-data.js"></script>
   <script>
   (function () {
-    var A = AMI_APPS, esc = A.esc, t = A.t, app = null, id = A.param("app");
+    var A = AMI_APPS, esc = A.esc, t = A.t, app = null, id = A.param("app"), fixe = null;
     var y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
     function rendre() {
       var titre = document.getElementById("pol-title"), date = document.getElementById("pol-date"),
           corps = document.getElementById("pol-body"), retour = document.getElementById("pol-back");
-      if (!app) return;
+      if (!app || fixe) return;
       titre.removeAttribute("data-i18n");
       titre.textContent = t("app.policyOf") + app.nom;
       document.title = titre.textContent;
@@ -78,6 +307,19 @@
       var html = A.texteRiche(A.tr(app.politique));
       corps.innerHTML = html || "<p>" + esc(t("app.noPolicy")) + "</p>";
       retour.innerHTML = '<a class="btn btn-ghost" href="application.html?app=' + encodeURIComponent(app.id) + '">' + esc(t("app.back").replace(/^[←→]\s*/, "")) + " — " + esc(app.nom) + "</a>";
+    }
+    fixe = id && document.querySelector('[data-pol-app="' + id + '"]');
+    if (fixe) {
+      fixe.hidden = false;
+      ["pol-title", "pol-date", "pol-body"].forEach(function (k) { document.getElementById(k).hidden = true; });
+      var titreFixe = function () { var h = fixe.querySelector("[data-lang-block]:not([hidden]) h1"); if (h) document.title = h.textContent; };
+      titreFixe(); document.addEventListener("langchange", titreFixe);
+      A.charger().then(function (liste) {
+        app = liste.filter(function (a) { return a.id === id; })[0] || null;
+        var retour = document.getElementById("pol-back");
+        if (app) retour.innerHTML = '<a class="btn btn-ghost" href="application.html?app=' + encodeURIComponent(app.id) + '">' + esc(t("app.back").replace(/^[←→]\s*/, "")) + " — " + esc(app.nom) + "</a>";
+      }).catch(function () {});
+      return;
     }
     A.charger().then(function (liste) {
       app = liste.filter(function (a) { return a.id === id; })[0] || null;

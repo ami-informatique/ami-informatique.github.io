@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pay.title">Conditions de paiement</title>
+  <meta name="theme-color" content="#0B3C66">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Cairo:wght@400;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () { try {
+      var m = /[?&]lang=(fr|en|ar)\b/.exec(location.search), l = m ? m[1] : localStorage.getItem("ami-lang");
+      if (l === "en" || l === "ar") { document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr"; }
+    } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <!-- Conditions de paiement et de remboursement (AMI Ticket et AMI Vendeur), en 3 langues. -->
+  <header class="site-header legal-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-i18n-attr="aria-label:brand.home">
+        <img src="assets/img/favicon.png" alt="" width="36" height="36">
+        <span class="brand-text"><span class="brand-ami">AMI</span> Informatique</span>
+      </a>
+      <div class="header-actions">
+        <a href="index.html" class="legal-back legal-back-top" data-i18n="priv.back">← Retour au site</a>
+        <div class="lang">
+          <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" data-i18n-attr="aria-label:lang.label">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8ZM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4ZM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3Zm.8 2h3a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16Zm3-8h-3a8 8 0 0 1 4.4-3.6A15.7 15.7 0 0 0 8.1 8ZM12 20a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20Zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4Zm.2 5.6a15.7 15.7 0 0 0 1.4-3.6h3a8 8 0 0 1-4.4 3.6Zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4h-3.4Z"/></svg>
+            <span data-lang-current>FR</span>
+          </button>
+          <ul class="lang-menu" hidden>
+            <li><button type="button" data-set-lang="fr" lang="fr">Français</button></li>
+            <li><button type="button" data-set-lang="en" lang="en">English</button></li>
+            <li><button type="button" data-set-lang="ar" lang="ar" dir="rtl">العربية</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container legal-inner">
+<div data-lang-block="fr">
+<h1>Conditions de paiement et de remboursement — <bdi>AMI Informatique</bdi></h1>
+<p class="legal-date">Applications <bdi>AMI Ticket</bdi> et <bdi>AMI Vendeur</bdi> — Maradi, Niger.</p>
+<h2>1. Ce que vous achetez</h2>
+<p>Une <strong>licence d'utilisation</strong> de l'application, valable pour <strong>un seul téléphone</strong>. <bdi>AMI Ticket</bdi> et <bdi>AMI Vendeur</bdi> sont deux licences distinctes, payées séparément. Chaque application offre <strong>1 mois d'essai gratuit</strong>.</p>
+<h2>2. Prix (en francs CFA)</h2>
+<div class="legal-table-wrap"><table class="legal-table"><caption>AMI Ticket</caption><thead><tr><th>Formule</th><th>Par an</th><th>Par mois</th></tr></thead><tbody><tr><td><bdi>3</bdi> routeurs</td><td><bdi>10 000 F</bdi></td><td><bdi>1 500 F</bdi></td></tr><tr><td><bdi>10</bdi> routeurs</td><td><bdi>30 000 F</bdi></td><td><bdi>4 000 F</bdi></td></tr><tr><td><bdi>30</bdi> routeurs</td><td><bdi>81 000 F</bdi></td><td><bdi>10 500 F</bdi></td></tr><tr><td><bdi>100</bdi> routeurs</td><td><bdi>174 000 F</bdi></td><td><bdi>17 500 F</bdi></td></tr></tbody></table></div>
+<p class="legal-price"><strong>AMI Vendeur</strong> : <bdi>1 500 F par an et par téléphone</bdi></p>
+<p>Les licences achetées avant la mise en place du paiement en ligne restent valables jusqu'à leur date de fin, au prix auquel elles ont été payées (dans <bdi>AMI Ticket</bdi> comme dans <bdi>AMI Vendeur</bdi>).</p>
+<h2>3. Paiement</h2>
+<p>Le paiement se fait dans l'application, sur la page sécurisée de notre prestataire <strong>FedaPay</strong>, par <strong>carte Visa ou Mastercard</strong> ou par <strong>Airtel Money</strong>. Nous ne voyons ni ne conservons votre numéro de carte ni votre code Airtel Money : ils sont traités par FedaPay et votre opérateur. Le prix de la licence est le prix affiché dans l'application (par exemple <bdi>1 500 F</bdi>). Les frais de transaction du prestataire de paiement (environ <bdi>4 %</bdi>, par exemple <bdi>62 F</bdi> pour <bdi>1 500 F</bdi>) sont à la charge du client et s'ajoutent au prix : le montant total à payer est affiché sur la page de paiement FedaPay avant que vous confirmiez. <bdi>AMI Informatique</bdi> n'ajoute aucun autre frais.</p>
+<h2>4. Activation et durée</h2>
+<p>Dès que le paiement est confirmé, la licence est créée pour votre téléphone et <strong>s'active toute seule</strong> dans l'application (connexion internet nécessaire à ce moment-là). La durée (1 mois = 30 jours, 1 an = 365 jours) commence à l'activation. Une licence doit être activée dans les <strong>7 jours</strong> qui suivent sa création, au-delà les jours non utilisés sont perdus.</p>
+<h2>5. Remboursement</h2>
+<ul><li><strong>Après l'activation de la licence, aucun remboursement n'est possible</strong>, puisque le service est alors fourni.</li><li>Si vous avez été <strong>débité sans recevoir de licence</strong>, ou débité deux fois pour la même commande, nous vous <strong>rembourserons ou créerons la licence</strong> après vérification, si vous nous écrivez dans les <strong>7 jours</strong> avec la référence de la commande (elle commence par « AMI- ») et la preuve du paiement.</li><li>L'essai gratuit vous permet de vérifier que l'application vous convient avant d'acheter.</li></ul>
+<h2>6. Changement de téléphone (transfert de licence)</h2>
+<p>Une licence est liée au téléphone pour lequel elle a été créée. Si vous changez de téléphone, vous pouvez <strong>transférer votre licence vers le nouveau, jusqu'à 3 fois par an</strong>. Le transfert est confirmé par un code à 6 chiffres envoyé à votre adresse e-mail. Il ne prolonge pas la durée de la licence.</p>
+<p>Dès que le transfert est fait, <strong>l'ancien téléphone n'a plus de licence</strong> : l'application s'y bloque dès qu'il se reconnecte à internet. Pour cette raison, l'application contacte notre serveur de temps en temps (au moins tous les 60 jours, avec 14 jours de tolérance) pour vérifier que la licence est toujours valable pour ce téléphone. Rien d'autre n'est envoyé : ni vos ventes, ni vos mots de passe, ni les noms de vos routeurs.</p>
+<p>Au-delà de 3 transferts dans l'année, ou en cas de téléphone perdu sans accès à votre e-mail, contactez-nous.</p>
+<h2>7. Vos données</h2>
+<p>Nous gardons seulement ce qui est nécessaire pour vous délivrer la licence : référence de commande, formule, identifiant de l'appareil (empreinte, sans donnée personnelle lisible), montant et date. Nous ne vendons pas ces données. Voir la Politique de confidentialité.</p>
+<h2>8. Contact</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Niger — WhatsApp / téléphone : <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail : <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p>
+</div>
+<div data-lang-block="en" hidden>
+<h1>Payment and refund terms — <bdi>AMI Informatique</bdi></h1>
+<p class="legal-date"><bdi>AMI Ticket</bdi> and <bdi>AMI Vendeur</bdi> apps — Maradi, Niger.</p>
+<h2>1. What you are buying</h2>
+<p>A <strong>licence to use</strong> the app, valid for <strong>one phone only</strong>. <bdi>AMI Ticket</bdi> and <bdi>AMI Vendeur</bdi> are two separate licences, paid for separately. Each app offers a <strong>1-month free trial</strong>.</p>
+<h2>2. Prices (in CFA francs)</h2>
+<div class="legal-table-wrap"><table class="legal-table"><caption>AMI Ticket</caption><thead><tr><th>Plan</th><th>Per year</th><th>Per month</th></tr></thead><tbody><tr><td><bdi>3</bdi> routers</td><td><bdi>10,000 F</bdi></td><td><bdi>1,500 F</bdi></td></tr><tr><td><bdi>10</bdi> routers</td><td><bdi>30,000 F</bdi></td><td><bdi>4,000 F</bdi></td></tr><tr><td><bdi>30</bdi> routers</td><td><bdi>81,000 F</bdi></td><td><bdi>10,500 F</bdi></td></tr><tr><td><bdi>100</bdi> routers</td><td><bdi>174,000 F</bdi></td><td><bdi>17,500 F</bdi></td></tr></tbody></table></div>
+<p class="legal-price"><strong>AMI Vendeur</strong>: <bdi>1,500 F per year per phone</bdi></p>
+<p>Licences bought before online payment was introduced remain valid until their end date, at the price at which they were paid (in <bdi>AMI Ticket</bdi> as in <bdi>AMI Vendeur</bdi>).</p>
+<h2>3. Payment</h2>
+<p>Payment is made in the app, on the secure page of our provider <strong>FedaPay</strong>, by <strong>Visa or Mastercard card</strong> or by <strong>Airtel Money</strong>. We neither see nor keep your card number or your Airtel Money PIN: they are processed by FedaPay and your operator. The price of the licence is the price shown in the app (for example <bdi>1,500 F</bdi>). The payment provider's transaction fees (about 4%, for example <bdi>62 F</bdi> for <bdi>1,500 F</bdi>) are paid by the customer and are added to the price: the total amount to pay is shown on the FedaPay payment page before you confirm. <bdi>AMI Informatique</bdi> adds no other fees.</p>
+<h2>4. Activation and duration</h2>
+<p>As soon as the payment is confirmed, the licence is created for your phone and <strong>activates by itself</strong> in the app (an internet connection is needed at that moment). The duration (1 month = 30 days, 1 year = 365 days) starts at activation. A licence must be activated within <strong>7 days</strong> of its creation; after that, the unused days are lost.</p>
+<h2>5. Refunds</h2>
+<ul><li><strong>Once the licence has been activated, no refund is possible</strong>, since the service has then been provided.</li><li>If you were <strong>charged without receiving a licence</strong>, or charged twice for the same order, we will <strong>refund you or create the licence</strong> after checking, if you write to us within <strong>7 days</strong> with the order reference (it starts with "AMI-") and proof of payment.</li><li>The free trial lets you check that the app suits you before buying.</li></ul>
+<h2>6. Changing phones (licence transfer)</h2>
+<p>A licence is tied to the phone for which it was created. If you change phones, you can <strong>transfer your licence to the new one, up to 3 times a year</strong>. The transfer is confirmed by a 6-digit code sent to your e-mail address. It does not extend the licence period.</p>
+<p>As soon as the transfer is done, <strong>the old phone no longer has a licence</strong>: the app is blocked on it as soon as it reconnects to the internet. For this reason, the app contacts our server from time to time (at least every 60 days, with 14 days of grace) to check that the licence is still valid for this phone. Nothing else is sent: not your sales, not your passwords, not the names of your routers.</p>
+<p>Beyond 3 transfers in a year, or if your phone is lost and you have no access to your e-mail, contact us.</p>
+<h2>7. Your data</h2>
+<p>We only keep what is needed to issue your licence: order reference, plan, device identifier (a fingerprint, with no readable personal data), amount and date. We do not sell this data. See the Privacy policy.</p>
+<h2>8. Contact</h2>
+<p><bdi>AMI Informatique</bdi>, Maradi, Niger — WhatsApp / phone: <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — e-mail: <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p>
+</div>
+<div data-lang-block="ar" hidden dir="rtl">
+<h1>شروط الدفع والاسترداد — <bdi>AMI Informatique</bdi></h1>
+<p class="legal-date">تطبيقا <bdi>AMI Ticket</bdi> وAMI Vendeur — مارادي، النيجر.</p>
+<h2>1. ما الذي تشترونه</h2>
+<p><strong>ترخيص استخدام</strong> للتطبيق، صالح <strong>لهاتف واحد فقط</strong>. <bdi>AMI Ticket</bdi> وAMI Vendeur ترخيصان منفصلان، يُدفع ثمن كل منهما على حدة. ويوفّر كل تطبيق <strong>شهراً واحداً من التجربة المجانية</strong>.</p>
+<h2>2. الأسعار (بالفرنك الإفريقي)</h2>
+<div class="legal-table-wrap"><table class="legal-table"><caption>AMI Ticket</caption><thead><tr><th>الباقة</th><th>في السنة</th><th>في الشهر</th></tr></thead><tbody><tr><td><bdi>3</bdi> أجهزة توجيه</td><td><bdi>10 000 فرنك</bdi></td><td><bdi>1 500 فرنك</bdi></td></tr><tr><td><bdi>10</bdi> أجهزة توجيه</td><td><bdi>30 000 فرنك</bdi></td><td><bdi>4 000 فرنك</bdi></td></tr><tr><td><bdi>30</bdi> جهاز توجيه</td><td><bdi>81 000 فرنك</bdi></td><td><bdi>10 500 فرنك</bdi></td></tr><tr><td><bdi>100</bdi> جهاز توجيه</td><td><bdi>174 000 فرنك</bdi></td><td><bdi>17 500 فرنك</bdi></td></tr></tbody></table></div>
+<p class="legal-price"><strong>AMI Vendeur</strong>: <bdi>1 500 فرنك في السنة لكل هاتف</bdi></p>
+<p>تبقى التراخيص التي اشتُريت قبل اعتماد الدفع الإلكتروني صالحة حتى تاريخ انتهائها، بالسعر الذي دُفعت به (في <bdi>AMI Ticket</bdi> كما في <bdi>AMI Vendeur</bdi>).</p>
+<h2>3. الدفع</h2>
+<p>يتم الدفع داخل التطبيق، على الصفحة الآمنة لمزوّدنا <strong>FedaPay</strong>، <strong>ببطاقة Visa أو Mastercard</strong> أو عبر <strong>Airtel Money</strong>. لا نرى ولا نحتفظ برقم بطاقتكم ولا برمز Airtel Money الخاص بكم: فهي تُعالَج لدى FedaPay ومشغّلكم. سعر الترخيص هو السعر المعروض في التطبيق (مثلاً <bdi>1 500</bdi> فرنك). رسوم المعاملة الخاصة بمزوّد خدمة الدفع (حوالي <bdi>4 %</bdi>، مثلاً <bdi>62</bdi> فرنكاً مقابل <bdi>1 500</bdi> فرنك) يتحمّلها الزبون وتُضاف إلى السعر: ويُعرض المبلغ الإجمالي الواجب دفعه على صفحة الدفع FedaPay قبل أن تؤكّدوا. ولا تضيف <bdi>AMI Informatique</bdi> أي رسوم أخرى.</p>
+<h2>4. التفعيل والمدة</h2>
+<p>بمجرد تأكيد الدفع، يُنشأ الترخيص لهاتفكم و<strong>يتفعّل تلقائياً</strong> في التطبيق (يلزم اتصال بالإنترنت في تلك اللحظة). تبدأ المدة (شهر = 30 يوماً، سنة = 365 يوماً) عند التفعيل. يجب تفعيل الترخيص خلال <strong>7 أيام</strong> من إنشائه، وبعدها تضيع الأيام غير المستخدمة.</p>
+<h2>5. الاسترداد</h2>
+<ul><li><strong>بعد تفعيل الترخيص، لا يمكن استرداد المبلغ</strong>، لأن الخدمة تكون قد قُدّمت حينها.</li><li>إذا <strong>خُصم المبلغ منكم دون أن تتلقوا ترخيصاً</strong>، أو خُصم مرتين للطلب نفسه، فسوف <strong>نعيد إليكم المبلغ أو ننشئ الترخيص</strong> بعد التحقق، إذا راسلتمونا خلال <strong>7 أيام</strong> مع مرجع الطلب (يبدأ بـ «AMI-») وإثبات الدفع.</li><li>تتيح لكم التجربة المجانية التأكد من أن التطبيق يناسبكم قبل الشراء.</li></ul>
+<h2>6. تغيير الهاتف (نقل الترخيص)</h2>
+<p>الترخيص مرتبط بالهاتف الذي أُنشئ له. إذا غيّرتم الهاتف، يمكنكم <strong>نقل ترخيصكم إلى الهاتف الجديد، حتى 3 مرات في السنة</strong>. يُؤكَّد النقل برمز من 6 أرقام يُرسَل إلى بريدكم الإلكتروني. ولا يمدّد النقل مدة الترخيص.</p>
+<p>بمجرد إتمام النقل، <strong>لا يبقى للهاتف القديم أي ترخيص</strong>: إذ يتوقف التطبيق عليه بمجرد عودته إلى الاتصال بالإنترنت. ولهذا السبب، يتصل التطبيق بخادمنا من حين لآخر (مرة كل 60 يوماً على الأقل، مع مهلة تسامح مدتها 14 يوماً) للتحقق من أن الترخيص لا يزال صالحاً لهذا الهاتف. ولا يُرسَل أي شيء آخر: لا مبيعاتكم، ولا كلمات مروركم، ولا أسماء أجهزة التوجيه الخاصة بكم.</p>
+<p>إذا تجاوزتم 3 عمليات نقل في السنة، أو فقدتم هاتفكم دون إمكانية الوصول إلى بريدكم الإلكتروني، تواصلوا معنا.</p>
+<h2>7. بياناتكم</h2>
+<p>لا نحتفظ إلا بما يلزم لإصدار ترخيصكم: مرجع الطلب، والباقة، ومعرّف الجهاز (بصمة، دون أي بيانات شخصية قابلة للقراءة)، والمبلغ، والتاريخ. لا نبيع هذه البيانات. انظروا سياسة الخصوصية.</p>
+<h2>8. التواصل</h2>
+<p><bdi>AMI Informatique</bdi>، مارادي، النيجر — واتساب / هاتف: <a href="https://wa.me/22792911341"><bdi>+227 92 91 13 41</bdi></a> — البريد الإلكتروني: <a href="mailto:amiinformatique2017@gmail.com"><bdi>amiinformatique2017@gmail.com</bdi></a></p>
+</div>
+      <p class="legal-back-bottom"><a href="index.html" class="btn btn-ghost" data-i18n="priv.back">← Retour au site</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="brand-ami">AMI</span> Informatique</p>
+      <p class="footer-copy">© <span id="year">2026</span> AMI Informatique · <span data-i18n="footer.city">Maradi, Niger</span></p>
+      <nav class="footer-links" data-i18n-attr="aria-label:footer.legal" aria-label="Informations légales"><a href="confidentialite.html" data-i18n="footer.privacy">Politique de confidentialité</a><a href="conditions-utilisation.html" data-i18n="footer.terms">Conditions d'utilisation</a><a href="conditions-paiement.html" data-i18n="footer.payment">Conditions de paiement</a><a href="supprimer-mes-donnees.html" data-i18n="footer.delete">Supprimer mes données</a></nav>
+    </div>
+  </footer>
+
+    <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script>(function(){var y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();})();</script>
+</body>
+</html>

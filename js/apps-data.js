@@ -73,6 +73,7 @@ var AMI_APPS = (function () {
         icone: chemin(a.icone),
         description: a.description || {},
         note: a.note || {},
+        avis: a.avis || {},
         bientot: !!a.bientot,
         playStore: String(a.playStore || "").trim(),
         playStoreBientot: !!a.playStoreBientot,

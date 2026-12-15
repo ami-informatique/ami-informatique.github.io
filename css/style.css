@@ -720,3 +720,36 @@ a.app-icon { text-decoration: none; }
 /* Note importante d'une application (champ « Note importante » de Pages CMS) */
 .app-note { margin: 12px 0 0; padding: 10px 12px 10px 14px; background: #FFF6DB; border-left: 4px solid #E0A100; border-radius: 8px; color: #4A3700; font-size: .92rem; font-weight: 600; line-height: 1.45; }
 [dir="rtl"] .app-note { border-left: 0; border-right: 4px solid #E0A100; padding: 10px 14px 10px 12px; }
+
+/* ===== Pages légales : éditeur, tableaux, onglets, pied de page ===== */
+.legal bdi { white-space: nowrap; }
+.legal .legal-date { margin-bottom: 16px; }
+.legal-publisher { background: var(--light); border-radius: 10px; padding: 14px 16px; margin: 0 0 24px; font-size: .95rem; }
+.legal-publisher p { margin: 0; }
+.legal-publisher p + p { margin-top: 6px; }
+.legal a { overflow-wrap: anywhere; }
+.legal-table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+.legal-table { width: 100%; border-collapse: collapse; font-size: .95rem; background: #fff; }
+.legal-table caption { text-align: start; font-weight: 700; color: var(--blue-dark); padding-bottom: 6px; }
+.legal-table th, .legal-table td { border: 1px solid #D6DEE8; padding: 8px 10px; text-align: start; }
+.legal-table th { background: var(--light); color: var(--blue-dark); }
+.legal-price { margin: 0 0 12px; }
+.legal-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 24px; }
+.legal-tabs a { padding: 8px 16px; border-radius: 999px; border: 2px solid var(--blue); color: var(--blue); font-weight: 700; text-decoration: none; }
+.legal-tabs a.is-active { background: var(--blue); color: #fff; }
+.legal-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 8px; }
+.legal-back-bottom { margin-top: 40px; }
+.footer-links { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .9rem; }
+.footer-links a { color: rgba(255,255,255,.85); }
+.footer-links a:hover { color: var(--white); }
+
+/* ===== Avis en haut de la page d'une application ===== */
+.app-avis { margin: 0 0 24px; padding: 18px 20px; background: #FFF6DB; border: 2px solid #E0A100; border-radius: 12px; color: #3D2E00; line-height: 1.55; }
+.app-avis h2 { margin: 0 0 10px; font-size: 1.2rem; color: #6B4E00; line-height: 1.35; }
+.app-avis p { margin: 8px 0 0; }
+.app-avis ol { margin: 8px 0 0; padding-inline-start: 1.4em; }
+.app-avis li { margin: 4px 0; font-weight: 600; }
+.app-avis a { color: #0B6B3A; font-weight: 700; }
+.app-avis bdi { white-space: nowrap; }
+.app-detail .app-privacy { display: block; width: max-content; max-width: 100%; }
+.app-detail .app-terms { margin-top: 0; }

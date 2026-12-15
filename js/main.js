@@ -203,7 +203,12 @@
   // Page « confidentialité » du site : liste des politiques de chaque application
   function rendreListeConf() {
     if (!listeConf || !APPS) return;
-    listeConf.innerHTML = APPS.map(function (a) {
+    var liste = APPS.slice();
+    // Politiques intégrées à confidentialite-app.html, affichées même si l'application n'a pas encore de fiche
+    [{ id: "ami-ticket", nom: "AMI Ticket" }, { id: "ami-vendeur", nom: "AMI Vendeur" }].forEach(function (x) {
+      if (!liste.some(function (a) { return a.id === x.id; })) liste.push(x);
+    });
+    listeConf.innerHTML = liste.map(function (a) {
       return '<li><a href="confidentialite-app.html?app=' + encodeURIComponent(a.id) + "&lang=" + langue() + '"><bdi>' + esc(a.nom) + "</bdi> — " + esc(t("apps.privacy")) + "</a></li>";
     }).join("");
   }
