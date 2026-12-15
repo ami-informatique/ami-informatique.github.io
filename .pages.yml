@@ -76,6 +76,24 @@ content:
           - { name: fr, label: "Français", type: text }
           - { name: en, label: "Anglais (facultatif)", type: text }
           - { name: ar, label: "Arabe (facultatif)", type: text }
+      - name: avis
+        label: "Avis en haut de la page de l'application (grand encadré — videz le titre pour l'enlever)"
+        type: object
+        fields:
+          - name: titre
+            label: Titre de l'avis
+            type: object
+            fields:
+              - { name: fr, label: "Français", type: string }
+              - { name: en, label: "Anglais (facultatif)", type: string }
+              - { name: ar, label: "Arabe (facultatif)", type: string }
+          - name: texte
+            label: "Texte de l'avis (une ligne qui commence par « 1. », « 2. »… devient une étape numérotée)"
+            type: object
+            fields:
+              - { name: fr, label: "Français", type: text }
+              - { name: en, label: "Anglais (facultatif)", type: text }
+              - { name: ar, label: "Arabe (facultatif)", type: text }
       - name: bientot
         label: "« Bientôt disponible » (cochez tant que l'application n'est pas téléchargeable)"
         type: boolean
