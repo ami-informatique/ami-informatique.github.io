@@ -85,7 +85,7 @@ var I18N = {
     "footer.legal": "Informations légales",
     "terms.title": "Conditions d'utilisation",
     "pay.title": "Conditions de paiement",
-    "del.title": "Supprimer mes données",
+    "del.title": "Supprimer mes données — AMI Ticket",
 
     "devis.kicker": "Devis gratuit",
     "devis.title": "Demander un devis",
@@ -256,7 +256,7 @@ var I18N = {
     "footer.legal": "Legal information",
     "terms.title": "Terms of use",
     "pay.title": "Payment terms",
-    "del.title": "Delete my data",
+    "del.title": "Delete my data — AMI Ticket",
 
     "devis.kicker": "Free quote",
     "devis.title": "Request a quote",
@@ -427,7 +427,7 @@ var I18N = {
     "footer.legal": "معلومات قانونية",
     "terms.title": "شروط الاستخدام",
     "pay.title": "شروط الدفع",
-    "del.title": "حذف بياناتي",
+    "del.title": "حذف بياناتي — AMI Ticket",
 
     "devis.kicker": "عرض سعر مجاني",
     "devis.title": "اطلب عرض سعر",

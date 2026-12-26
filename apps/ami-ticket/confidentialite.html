@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — AMI Ticket</title>
-  <!-- Ancienne adresse : redirige vers la page générique (le texte est géré dans l'administration) -->
+  <!-- Ancienne adresse : redirige vers la page générique (texte officiel dans confidentialite-app.html) -->
   <meta http-equiv="refresh" content="0; url=../../confidentialite-app.html?app=ami-ticket">
   <script>
-    var m = /[?&]lang=(fr|en|ar)\b/.exec(location.search);
-    location.replace("../../confidentialite-app.html?app=ami-ticket" + (m ? "&lang=" + m[1] : ""));
+    var m = /[?&]lang=(fr|en|ar)\b/.exec(location.search), p = /[?&]src=play\b/.test(location.search);
+    location.replace("../../confidentialite-app.html?app=ami-ticket" + (m ? "&lang=" + m[1] : "") + (p ? "&src=play" : ""));
   </script>
 </head>
 <body>

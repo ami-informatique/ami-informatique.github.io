@@ -8,6 +8,10 @@
   var id = A.param("app");
   var app = null;
   var DL = {};
+  var MARQUE = { "ami-ticket": {
+    fr: "MikroTik est une marque de Mikrotīkls SIA. AMI Ticket est une application indépendante, sans lien avec cette société.",
+    en: "MikroTik is a trademark of Mikrotīkls SIA. AMI Ticket is an independent app, not affiliated with that company.",
+    ar: "MikroTik علامة تجارية مملوكة لشركة Mikrotīkls SIA. وAMI Ticket تطبيق مستقل لا تربطه أي صلة بهذه الشركة." } };
   var CONDITIONS = { "ami-ticket": 1, "ami-vendeur": 1 };   // applications qui ont une page « Conditions d'utilisation »
 
   var ICONE_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.5-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5Z"/></svg>';
@@ -70,6 +74,7 @@
         "</div>" +
         (tr(app.note).trim() ? '<p class="app-note" dir="auto">' + esc(tr(app.note).trim()) + "</p>" : "") +
         '<p class="app-detail-desc">' + esc(tr(app.description)) + "</p>" +
+        (MARQUE[app.id] ? '<p class="app-trademark" dir="auto">' + esc(tr(MARQUE[app.id])) + "</p>" : "") +
         '<div class="app-actions">' + boutons + "</div>" +
         '<a class="app-privacy" href="confidentialite-app.html?app=' + encodeURIComponent(app.id) + "&lang=" + A.langue() + '">' + esc(t("apps.privacy")) + "</a>" +
         (CONDITIONS[app.id] ? ' <a class="app-privacy app-terms" href="conditions-utilisation.html?app=' + encodeURIComponent(app.id) + "&lang=" + A.langue() + '">' + esc(t("footer.terms")) + "</a>" : "") +

@@ -753,3 +753,10 @@ a.app-icon { text-decoration: none; }
 .app-avis bdi { white-space: nowrap; }
 .app-detail .app-privacy { display: block; width: max-content; max-width: 100%; }
 .app-detail .app-terms { margin-top: 0; }
+
+/* ===== Mention de marque et mode « src=play » ===== */
+.app-trademark { margin: -4px 0 16px; font-size: .85rem; color: var(--muted, #5B6B7D); }
+.src-play .legal-back, .src-play #pol-back, .src-play .legal-back-bottom,
+.src-play .footer-links a:not([href*="supprimer-mes-donnees"]) { display: none !important; }
+.src-play .brand { pointer-events: none; cursor: default; }
+.legal a.del-link bdi { white-space: normal; overflow-wrap: anywhere; word-break: break-all; }
