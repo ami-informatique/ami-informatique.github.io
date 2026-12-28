@@ -23,9 +23,9 @@ const APPLICATIONS = [
   {
     nom: "AMI Ticket",
     description: {
-      fr: "Application Android pour vendre des tickets Wi-Fi sur vos routeurs MikroTik : création des tickets, gestion des vendeurs, ventes et rapports. Fonctionne hors ligne.",
-      en: "An Android app to sell Wi-Fi tickets on your MikroTik routers: ticket creation, seller management, sales and reports. Works offline.",
-      ar: "تطبيق أندرويد لبيع تذاكر الواي فاي على أجهزة التوجيه MikroTik الخاصة بكم: إنشاء التذاكر، وإدارة البائعين، والمبيعات والتقارير. يعمل دون اتصال بالإنترنت."
+      fr: "Application Android pour vendre des tickets Wi-Fi sur vos routeurs MikroTik : création des tickets, gestion des vendeurs, ventes et rapports. La vente de tickets marche sans internet, sur le Wi-Fi du routeur. Internet sert à la licence et à l'accès à distance.",
+      en: "An Android app to sell Wi-Fi tickets on your MikroTik routers: ticket creation, seller management, sales and reports. Ticket sales work without internet, on the router's Wi-Fi. The internet is used for the licence and for remote access.",
+      ar: "تطبيق أندرويد لبيع تذاكر الواي فاي على أجهزة التوجيه MikroTik الخاصة بكم: إنشاء التذاكر، وإدارة البائعين، والمبيعات والتقارير. يعمل بيع التذاكر دون إنترنت، عبر شبكة الواي فاي الخاصة بجهاز التوجيه. ويُستخدم الإنترنت للترخيص وللوصول عن بُعد."
     },
     plateforme: "Android",
     version: "1.0.0",
