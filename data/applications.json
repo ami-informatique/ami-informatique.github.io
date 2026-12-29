@@ -67,7 +67,7 @@
     "nom": "Hotspot Express",
     "id": "hotspot-express",
     "plateforme": "Windows",
-    "version": "1.0.0",
+    "version": "1.2.2",
     "icone": "assets/apps/hotspot-express.png",
     "description": {
       "fr": "Logiciel Windows qui configure en 2 minutes un portail Wi‑Fi (hotspot) sur vos routeurs MikroTik, étape par étape, sans être expert.",
@@ -76,8 +76,8 @@
     },
     "bientot": false,
     "playStoreBientot": false,
-    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.0.0/HotspotExpress.exe",
-    "lienFichier2": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.0.0/HotspotExpress.zip",
+    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.2.2/HotspotExpress.exe",
+    "lienFichier2": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.2.2/HotspotExpress.zip",
     "politiqueDate": "2026-12-27",
     "politique": {
       "fr": "**Éditeur :** AMI Informatique — Maradi, Niger. **Contact :** amiinformatique2017@gmail.com — +227 92 91 13 41\n\nHotspot Express est un logiciel Windows qui configure des portails Wi-Fi sur des routeurs MikroTik. MikroTik est une marque de Mikrotīkls SIA ; Hotspot Express est un logiciel indépendant, sans lien avec cette société.\n\n**1. Ce qui reste sur votre ordinateur.** Les réglages, la licence et vos coordonnées sont gardés dans votre dossier utilisateur. La configuration du routeur (nom du Wi-Fi, adresses, mots de passe) est envoyée seulement à votre routeur. Elle ne nous est jamais transmise.\n\n**2. Achat d'une licence.** Votre nom, votre téléphone, votre e-mail, l'identifiant technique de l'ordinateur et la formule choisie sont envoyés à notre serveur quand vous touchez « Payer ». Le paiement se fait sur la page sécurisée de notre prestataire (actuellement iPay) : nous ne voyons ni votre carte, ni votre code secret. Nous gardons vos coordonnées, la référence, le montant, la date et la licence. Si vous choisissez WhatsApp, votre demande passe par ce service, selon ses propres conditions.\n\n**3. Essai gratuit.** Quand il y a internet, le logiciel envoie à notre serveur un identifiant technique de l'ordinateur et une empreinte de son matériel. Ils servent à retrouver la date de début de l'essai : un ordinateur a droit à un seul essai.\n\n**4. Contrôle de la licence et mises à jour.** Le logiciel vérifie en ligne que la licence est valable et consulte notre site pour savoir s'il existe une nouvelle version. Comme pour tout accès à internet, l'adresse IP est visible par le serveur.\n\n**5. Transfert de licence.** Si vous changez d'ordinateur, un code à 6 chiffres est envoyé à l'e-mail du paiement.\n\n**6. Partage.** Nous ne vendons pas vos données et ne faisons pas de publicité. Elles vont seulement aux prestataires nécessaires : paiement et envoi d'e-mails.\n\n**7. Conservation et suppression.** Les données de paiement et de licence sont gardées le temps de la licence et la durée exigée par les règles comptables. Vous pouvez demander leur suppression : voir la page « Supprimer mes données ». Elles sont alors effacées ou rendues anonymes. Une marque illisible (sans nom, sans code et sans contact), avec la date de début de l'essai, est gardée uniquement pour empêcher un second essai gratuit.\n\n**8. Vos droits.** Conformément à la loi nigérienne n° 2022-59 du 16 décembre 2022, vous pouvez demander l'accès à vos données, leur correction ou leur suppression. Vous pouvez aussi saisir la HAPDP.",

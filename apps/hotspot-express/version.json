@@ -1,20 +1,26 @@
 {
   "app": "Hotspot Express",
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 5,
+  "versionName": "1.2.2",
   "minVersionCode": 1,
-  "downloadUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.0.0/HotspotExpress.exe",
+  "downloadUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/hotspot-express-v1.2.2/HotspotExpress.exe",
   "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=hotspot-express",
-  "releaseDate": "2026-11-12",
+  "releaseDate": "2026-12-29",
   "changelog": {
     "fr": [
-      "Première version publique"
+      "Paiement en ligne de la licence par iPay.",
+      "Si vous revenez de la page de paiement sans payer, plus rien n'est bloqué.",
+      "Votre licence est retrouvée après une réinstallation."
     ],
     "en": [
-      "First public release"
+      "Online licence payment through iPay.",
+      "If you leave the payment page without paying, nothing stays blocked.",
+      "Your licence is recovered after a reinstallation."
     ],
     "ar": [
-      "الإصدار العام الأول"
+      "دفع ثمن الترخيص عبر الإنترنت بواسطة iPay.",
+      "إذا رجعتم من صفحة الدفع دون دفع فلن يبقى أي شيء معلّقًا.",
+      "يُسترجع ترخيصكم بعد إعادة التثبيت."
     ]
   }
 }
