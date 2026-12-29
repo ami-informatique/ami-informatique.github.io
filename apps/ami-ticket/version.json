@@ -2,7 +2,7 @@
   "app": "AMI Ticket",
   "versionCode": 126,
   "versionName": "1.0.9.101",
-  "minVersionCode": 85,
+  "minVersionCode": 126,
   "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.101/AMITicket-1.0.9.101.apk",
   "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=ami-ticket",
   "releaseDate": "2026-12-29",
