@@ -3,7 +3,7 @@
     "nom": "AMI Ticket",
     "id": "ami-ticket",
     "plateforme": "Android",
-    "version": "1.0.9.60",
+    "version": "1.0.9.101",
     "icone": "assets/apps/ami-ticket.png",
     "description": {
       "fr": "Application Android pour vendre des tickets Wi-Fi sur vos routeurs MikroTik : création des tickets, gestion des vendeurs, ventes et rapports. La vente de tickets marche sans internet, sur le Wi-Fi du routeur. Internet sert à la licence et à l'accès à distance.",
@@ -22,14 +22,14 @@
         "ar": "بعد التحديث: فعّلوا الوصول عن بعد للراوتر الخاص بكم"
       },
       "texte": {
-        "fr": "Après avoir installé la version 1.0.9.60 d'AMI Ticket, faites ceci une seule fois pour chaque routeur :\n1. Connectez votre téléphone au Wi-Fi du routeur.\n2. Ouvrez AMI Ticket, puis le routeur concerné.\n3. Touchez « Activer l'accès à distance » (sur l'Accueil du routeur, ou dans Modifier › Activer l'accès à distance).\n4. Attendez le message « Accès à distance activé ».\nCela concerne les clients qui ont une licence AMI Ticket active. Ensuite, vous pouvez gérer votre routeur à distance, sans être connecté à son Wi-Fi. Besoin d'aide ? WhatsApp +227 92 91 13 41.",
-        "en": "After installing version 1.0.9.60 of AMI Ticket, do this once for each router:\n1. Connect your phone to the router's Wi-Fi.\n2. Open AMI Ticket, then the router concerned.\n3. Tap “Enable remote access” (on the router's Home screen, or in Edit › Enable remote access).\n4. Wait for the message “Remote access enabled”.\nThis concerns customers with an active AMI Ticket licence. You can then manage your router remotely, without being connected to its Wi-Fi. Need help? WhatsApp +227 92 91 13 41.",
-        "ar": "بعد تثبيت الإصدار 1.0.9.60 من AMI Ticket، قوموا بما يلي مرة واحدة فقط لكل راوتر:\n1. وصّلوا هاتفكم بشبكة الواي فاي الخاصة بالراوتر.\n2. افتحوا AMI Ticket، ثم الراوتر المعني.\n3. المسوا «تفعيل الوصول عن بعد» (في الصفحة الرئيسية للراوتر، أو في تعديل › تفعيل الوصول عن بعد).\n4. انتظروا رسالة «تم تفعيل الوصول عن بعد».\nيخص هذا الزبائن الذين لديهم ترخيص AMI Ticket ساري المفعول. بعد ذلك، يمكنكم إدارة الراوتر عن بعد، دون الاتصال بشبكة الواي فاي الخاصة به. هل تحتاجون إلى مساعدة؟ واتساب +227 92 91 13 41."
+        "fr": "Après avoir installé la version 1.0.9.101 d'AMI Ticket, faites ceci une seule fois pour chaque routeur :\n1. Connectez votre téléphone au Wi-Fi du routeur.\n2. Ouvrez AMI Ticket, puis le routeur concerné.\n3. Touchez « Activer l'accès à distance » (sur l'Accueil du routeur, ou dans Modifier › Activer l'accès à distance).\n4. Attendez le message « Accès à distance activé ».\nCela concerne les clients qui ont une licence AMI Ticket active. Ensuite, vous pouvez gérer votre routeur à distance, sans être connecté à son Wi-Fi. Besoin d'aide ? WhatsApp +227 92 91 13 41.",
+        "en": "After installing version 1.0.9.101 of AMI Ticket, do this once for each router:\n1. Connect your phone to the router's Wi-Fi.\n2. Open AMI Ticket, then the router concerned.\n3. Tap “Enable remote access” (on the router's Home screen, or in Edit › Enable remote access).\n4. Wait for the message “Remote access enabled”.\nThis concerns customers with an active AMI Ticket licence. You can then manage your router remotely, without being connected to its Wi-Fi. Need help? WhatsApp +227 92 91 13 41.",
+        "ar": "بعد تثبيت الإصدار 1.0.9.101 من AMI Ticket، قوموا بما يلي مرة واحدة فقط لكل راوتر:\n1. وصّلوا هاتفكم بشبكة الواي فاي الخاصة بالراوتر.\n2. افتحوا AMI Ticket، ثم الراوتر المعني.\n3. المسوا «تفعيل الوصول عن بعد» (في الصفحة الرئيسية للراوتر، أو في تعديل › تفعيل الوصول عن بعد).\n4. انتظروا رسالة «تم تفعيل الوصول عن بعد».\nيخص هذا الزبائن الذين لديهم ترخيص AMI Ticket ساري المفعول. بعد ذلك، يمكنكم إدارة الراوتر عن بعد، دون الاتصال بشبكة الواي فاي الخاصة به. هل تحتاجون إلى مساعدة؟ واتساب +227 92 91 13 41."
       }
     },
     "bientot": false,
     "playStoreBientot": true,
-    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.60/AMITicket-1.0.9.60.apk",
+    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.101/AMITicket-1.0.9.101.apk",
     "politiqueDate": "2026-11-11",
     "politique": {
       "fr": "",

@@ -1,35 +1,38 @@
 {
   "app": "AMI Ticket",
-  "versionCode": 85,
-  "versionName": "1.0.9.60",
+  "versionCode": 126,
+  "versionName": "1.0.9.101",
   "minVersionCode": 85,
-  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.60/AMITicket-1.0.9.60.apk",
+  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.101/AMITicket-1.0.9.101.apk",
   "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=ami-ticket",
-  "releaseDate": "2026-12-15",
+  "releaseDate": "2026-12-29",
   "changelog": {
     "fr": [
-      "Après la mise à jour : ouvrez votre routeur et touchez « Activer l'accès à distance » (téléphone connecté au Wi-Fi du routeur).",
-      "Création d'un lot de tickets : le PDF s'ouvre seulement quand le routeur a confirmé tous les tickets, avec une barre de progression.",
-      "Invitation d'un vendeur (QR code) beaucoup plus rapide.",
-      "Licence : un seul montant affiché pour passer à plus de routeurs, et un bouton pour annuler un paiement en attente.",
-      "Suppression d'un routeur : la fenêtre se ferme correctement.",
-      "Routeur ajouté à distance : son adresse IP est corrigée automatiquement."
+      "Consommation internet du routeur, avec un calendrier : touchez un jour pour voir ce qui a été consommé.",
+      "Transférez un routeur à un autre propriétaire, avec ses tickets, ses ventes et ses vendeurs.",
+      "QR code sur les tickets : le client le scanne et se connecte. Pour l'activer : Portail captif, puis « Enregistrer et charger ».",
+      "Paiement en ligne : Mobile Money, carte, Amanata, Nita, Coris Money. Si vous revenez sans payer, plus rien n'est bloqué.",
+      "Meilleure prise en charge des routeurs sous RouterOS 6 : heure, fin des tickets et accès à distance.",
+      "Confirmation avant chaque vente, tickets valables jusqu'à 1 an, 13 nouveaux arrière-plans.",
+      "Politique de confidentialité et conditions mises à jour : l'application vous demandera votre accord une fois."
     ],
     "en": [
-      "After updating: open your router and tap “Enable remote access” (phone connected to the router's Wi-Fi).",
-      "Ticket batches: the PDF opens only after the router has confirmed all the tickets, with a progress bar.",
-      "Seller invitation (QR code) is much faster.",
-      "License: a single amount is shown when upgrading to more routers, and a button cancels a pending payment.",
-      "Deleting a router: the window now closes properly.",
-      "Router added remotely: its IP address is corrected automatically."
+      "Router internet usage, with a calendar: tap a day to see how much was used.",
+      "Transfer a router to another owner, with its tickets, sales and sellers.",
+      "QR code on tickets: the customer scans it and gets connected. To enable it: Captive portal, then “Save and upload”.",
+      "Online payment: Mobile Money, card, Amanata, Nita, Coris Money. If you come back without paying, nothing stays blocked.",
+      "Better support for RouterOS 6 routers: clock, ticket expiry and remote access.",
+      "Confirmation before each sale, tickets valid for up to 1 year, 13 new backgrounds.",
+      "Updated privacy policy and terms: the app will ask for your agreement once."
     ],
     "ar": [
-      "بعد التحديث: افتح الراوتر ثم فعّل الوصول عن بعد (والهاتف متصل بشبكة الواي فاي الخاصة بالراوتر).",
-      "إنشاء دفعة التذاكر: لا يُفتح ملف PDF إلا بعد أن يؤكد الراوتر إنشاء جميع التذاكر، مع شريط تقدم.",
-      "دعوة البائع (رمز QR) أصبحت أسرع بكثير.",
-      "الترخيص: يظهر مبلغ واحد فقط عند الترقية إلى عدد أكبر من الراوترات، مع زر لإلغاء دفع معلّق.",
-      "حذف راوتر: تُغلق النافذة بشكل صحيح.",
-      "راوتر مُضاف عن بعد: يتم تصحيح عنوان IP الخاص به تلقائياً."
+      "استهلاك الإنترنت في الراوتر مع تقويم: المس يومًا لرؤية ما تم استهلاكه.",
+      "نقل راوتر إلى مالك آخر مع تذاكره ومبيعاته وبائعيه.",
+      "رمز QR على التذاكر: يمسحه الزبون فيتصل بالشبكة. لتفعيله: افتح صفحة البوابة ثم احفظها وحمّلها على الراوتر.",
+      "الدفع عبر الإنترنت: Mobile Money والبطاقة وAmanata وNita وCoris Money. وإذا رجعت دون دفع فلن يبقى أي شيء معلّقًا.",
+      "دعم أفضل لأجهزة RouterOS 6: الوقت وانتهاء التذاكر والوصول عن بعد.",
+      "تأكيد قبل كل عملية بيع، وتذاكر صالحة حتى سنة، و13 خلفية جديدة.",
+      "تم تحديث سياسة الخصوصية والشروط: سيطلب التطبيق موافقتك مرة واحدة."
     ]
   }
 }
