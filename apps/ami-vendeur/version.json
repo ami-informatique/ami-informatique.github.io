@@ -1,0 +1,26 @@
+{
+  "app": "AMI Vendeur",
+  "versionCode": 40,
+  "versionName": "1.0.36",
+  "minVersionCode": 1,
+  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.36/AMIVendeur-1.0.36.apk",
+  "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=ami-vendeur",
+  "releaseDate": "2026-12-29",
+  "changelog": {
+    "fr": [
+      "Paiement en ligne : Mobile Money, carte, Amanata, Nita, Coris Money.",
+      "Vos coordonnées sont demandées une seule fois.",
+      "Si vous revenez de la page de paiement sans payer, plus rien n'est bloqué."
+    ],
+    "en": [
+      "Online payment: Mobile Money, card, Amanata, Nita, Coris Money.",
+      "Your contact details are asked only once.",
+      "If you leave the payment page without paying, nothing stays blocked."
+    ],
+    "ar": [
+      "الدفع عبر الإنترنت: Mobile Money والبطاقة وAmanata وNita وCoris Money.",
+      "تُطلب بياناتكم مرة واحدة فقط.",
+      "إذا رجعتم من صفحة الدفع دون دفع فلن يبقى أي شيء معلّقًا."
+    ]
+  }
+}

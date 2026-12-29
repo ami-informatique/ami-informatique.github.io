@@ -38,6 +38,32 @@
     }
   },
   {
+    "nom": "AMI Vendeur",
+    "id": "ami-vendeur",
+    "plateforme": "Android",
+    "version": "1.0.36",
+    "icone": "assets/apps/ami-vendeur.png",
+    "description": {
+      "fr": "Application Android pour les vendeurs de tickets Wi-Fi. Le propriétaire du réseau, qui utilise AMI Ticket, vous invite avec un QR code. Vous vendez ensuite ses tickets depuis votre téléphone et vous suivez vos ventes. La vente marche sans internet, sur le Wi-Fi du routeur. 1 mois d'essai gratuit, puis 1 500 F par an et par vendeur.",
+      "en": "An Android app for Wi-Fi ticket sellers. The network owner, who uses AMI Ticket, invites you with a QR code. You then sell their tickets from your phone and keep track of your sales. Selling works without internet, on the router's Wi-Fi. 1-month free trial, then 1,500 F per year per seller.",
+      "ar": "تطبيق أندرويد لبائعي تذاكر الواي فاي. يدعوكم مالك الشبكة، الذي يستخدم AMI Ticket، عبر رمز QR، ثم تبيعون تذاكره من هاتفكم وتتابعون مبيعاتكم. يعمل البيع دون إنترنت، عبر شبكة الواي فاي الخاصة بجهاز التوجيه. شهر تجريبي مجاني، ثم 1500 فرنك في السنة لكل بائع."
+    },
+    "note": {
+      "fr": "Cette application est pour les vendeurs. Si vous êtes le propriétaire du réseau, installez AMI Ticket.",
+      "en": "This app is for sellers. If you own the network, install AMI Ticket.",
+      "ar": "هذا التطبيق مخصص للبائعين. إذا كنتم مالك الشبكة، فثبّتوا AMI Ticket."
+    },
+    "bientot": false,
+    "playStoreBientot": false,
+    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.36/AMIVendeur-1.0.36.apk",
+    "politiqueDate": "2026-12-27",
+    "politique": {
+      "fr": "",
+      "en": "",
+      "ar": ""
+    }
+  },
+  {
     "nom": "Hotspot Express",
     "id": "hotspot-express",
     "plateforme": "Windows",
