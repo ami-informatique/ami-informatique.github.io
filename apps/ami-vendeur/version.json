@@ -1,26 +1,35 @@
 {
   "app": "AMI Vendeur",
-  "versionCode": 40,
-  "versionName": "1.0.36",
+  "versionCode": 44,
+  "versionName": "1.0.40",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.36/AMIVendeur-1.0.36.apk",
+  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.40/AMIVendeur-1.0.40.apk",
   "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=ami-vendeur",
-  "releaseDate": "2026-12-29",
+  "releaseDate": "2027-01-01",
   "changelog": {
     "fr": [
-      "Paiement en ligne : Mobile Money, carte, Amanata, Nita, Coris Money.",
-      "Vos coordonnées sont demandées une seule fois.",
-      "Si vous revenez de la page de paiement sans payer, plus rien n'est bloqué."
+      "Nouveau design, plus clair, avec un mode nuit.",
+      "Ventes : touchez un jour du graphique pour voir les ventes de ce jour.",
+      "Retrouvez un ticket en scannant son QR code.",
+      "Transférez votre licence vers un nouveau téléphone.",
+      "L'Admin peut voir et libérer tous les tickets du routeur avec son code.",
+      "Politique de confidentialité mise à jour : rapports de bug, que vous pouvez couper dans Paramètres."
     ],
     "en": [
-      "Online payment: Mobile Money, card, Amanata, Nita, Coris Money.",
-      "Your contact details are asked only once.",
-      "If you leave the payment page without paying, nothing stays blocked."
+      "New, clearer design, with a night mode.",
+      "Sales: tap a day on the chart to see that day's sales.",
+      "Find a ticket by scanning its QR code.",
+      "Transfer your licence to a new phone.",
+      "The Admin can see and release all the router's tickets with their code.",
+      "Updated privacy policy: bug reports, which you can turn off in Settings."
     ],
     "ar": [
-      "الدفع عبر الإنترنت: Mobile Money والبطاقة وAmanata وNita وCoris Money.",
-      "تُطلب بياناتكم مرة واحدة فقط.",
-      "إذا رجعتم من صفحة الدفع دون دفع فلن يبقى أي شيء معلّقًا."
+      "تصميم جديد أوضح، مع وضع ليلي.",
+      "المبيعات: المسوا يومًا في الرسم البياني لرؤية مبيعات ذلك اليوم.",
+      "ابحثوا عن تذكرة بمسح رمز QR الخاص بها.",
+      "انقلوا ترخيصكم إلى هاتف جديد.",
+      "يمكن للمدير رؤية جميع تذاكر الراوتر وتحريرها باستخدام رمزه.",
+      "تحديث سياسة الخصوصية: تقارير الأخطاء، ويمكنكم إيقافها من الإعدادات."
     ]
   }
 }

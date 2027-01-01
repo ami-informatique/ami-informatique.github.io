@@ -41,7 +41,7 @@
     "nom": "AMI Vendeur",
     "id": "ami-vendeur",
     "plateforme": "Android",
-    "version": "1.0.36",
+    "version": "1.0.40",
     "icone": "assets/apps/ami-vendeur.png",
     "description": {
       "fr": "Application Android pour les vendeurs de tickets Wi-Fi. Le propriétaire du réseau, qui utilise AMI Ticket, vous invite avec un QR code. Vous vendez ensuite ses tickets depuis votre téléphone et vous suivez vos ventes. La vente marche sans internet, sur le Wi-Fi du routeur. 1 mois d'essai gratuit, puis 1 500 F par an et par vendeur.",
@@ -55,7 +55,7 @@
     },
     "bientot": false,
     "playStoreBientot": false,
-    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.36/AMIVendeur-1.0.36.apk",
+    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-vendeur-v1.0.40/AMIVendeur-1.0.40.apk",
     "politiqueDate": "2026-12-27",
     "politique": {
       "fr": "",
