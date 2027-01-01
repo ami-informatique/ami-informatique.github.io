@@ -3,7 +3,7 @@
     "nom": "AMI Ticket",
     "id": "ami-ticket",
     "plateforme": "Android",
-    "version": "1.0.9.101",
+    "version": "1.0.9.111",
     "icone": "assets/apps/ami-ticket.png",
     "description": {
       "fr": "Application Android pour vendre des tickets Wi-Fi sur vos routeurs MikroTik : création des tickets, gestion des vendeurs, ventes et rapports. La vente de tickets marche sans internet, sur le Wi-Fi du routeur. Internet sert à la licence et à l'accès à distance.",
@@ -29,7 +29,7 @@
     },
     "bientot": false,
     "playStoreBientot": true,
-    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.101/AMITicket-1.0.9.101.apk",
+    "lienApk": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.111/AMITicket-1.0.9.111.apk",
     "politiqueDate": "2026-11-11",
     "politique": {
       "fr": "",

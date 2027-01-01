@@ -1,38 +1,35 @@
 {
   "app": "AMI Ticket",
-  "versionCode": 126,
-  "versionName": "1.0.9.101",
-  "minVersionCode": 126,
-  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.101/AMITicket-1.0.9.101.apk",
+  "versionCode": 136,
+  "versionName": "1.0.9.111",
+  "minVersionCode": 136,
+  "apkUrl": "https://github.com/ami-informatique/ami-informatique.github.io/releases/download/ami-ticket-v1.0.9.111/AMITicket-1.0.9.111.apk",
   "privacyPolicyUrl": "https://ami-informatique.github.io/confidentialite-app.html?app=ami-ticket",
-  "releaseDate": "2026-12-29",
+  "releaseDate": "2027-01-01",
   "changelog": {
     "fr": [
-      "Consommation internet du routeur, avec un calendrier : touchez un jour pour voir ce qui a été consommé.",
-      "Transférez un routeur à un autre propriétaire, avec ses tickets, ses ventes et ses vendeurs.",
-      "QR code sur les tickets : le client le scanne et se connecte. Pour l'activer : Portail captif, puis « Enregistrer et charger ».",
-      "Paiement en ligne : Mobile Money, carte, Amanata, Nita, Coris Money. Si vous revenez sans payer, plus rien n'est bloqué.",
-      "Meilleure prise en charge des routeurs sous RouterOS 6 : heure, fin des tickets et accès à distance.",
-      "Confirmation avant chaque vente, tickets valables jusqu'à 1 an, 13 nouveaux arrière-plans.",
-      "Politique de confidentialité et conditions mises à jour : l'application vous demandera votre accord une fois."
+      "Nouveau design, plus clair, avec un mode nuit.",
+      "Rapports : touchez un jour du graphique pour voir les ventes de ce jour.",
+      "Retrouvez un ticket en scannant son QR code.",
+      "Ticket thermique plus court : le QR code est à côté du texte.",
+      "Code Admin : l'Admin peut voir et libérer tous les tickets depuis AMI Vendeur.",
+      "Politique de confidentialité mise à jour : rapports de bug, que vous pouvez couper dans Paramètres."
     ],
     "en": [
-      "Router internet usage, with a calendar: tap a day to see how much was used.",
-      "Transfer a router to another owner, with its tickets, sales and sellers.",
-      "QR code on tickets: the customer scans it and gets connected. To enable it: Captive portal, then “Save and upload”.",
-      "Online payment: Mobile Money, card, Amanata, Nita, Coris Money. If you come back without paying, nothing stays blocked.",
-      "Better support for RouterOS 6 routers: clock, ticket expiry and remote access.",
-      "Confirmation before each sale, tickets valid for up to 1 year, 13 new backgrounds.",
-      "Updated privacy policy and terms: the app will ask for your agreement once."
+      "New, clearer design, with a night mode.",
+      "Reports: tap a day on the chart to see that day's sales.",
+      "Find a ticket by scanning its QR code.",
+      "Shorter thermal ticket: the QR code is next to the text.",
+      "Admin code: the Admin can see and release all tickets from AMI Vendeur.",
+      "Updated privacy policy: bug reports, which you can turn off in Settings."
     ],
     "ar": [
-      "استهلاك الإنترنت في الراوتر مع تقويم: المس يومًا لرؤية ما تم استهلاكه.",
-      "نقل راوتر إلى مالك آخر مع تذاكره ومبيعاته وبائعيه.",
-      "رمز QR على التذاكر: يمسحه الزبون فيتصل بالشبكة. لتفعيله: افتح صفحة البوابة ثم احفظها وحمّلها على الراوتر.",
-      "الدفع عبر الإنترنت: Mobile Money والبطاقة وAmanata وNita وCoris Money. وإذا رجعت دون دفع فلن يبقى أي شيء معلّقًا.",
-      "دعم أفضل لأجهزة RouterOS 6: الوقت وانتهاء التذاكر والوصول عن بعد.",
-      "تأكيد قبل كل عملية بيع، وتذاكر صالحة حتى سنة، و13 خلفية جديدة.",
-      "تم تحديث سياسة الخصوصية والشروط: سيطلب التطبيق موافقتك مرة واحدة."
+      "تصميم جديد أوضح، مع وضع ليلي.",
+      "التقارير: المسوا يومًا في الرسم البياني لرؤية مبيعات ذلك اليوم.",
+      "ابحثوا عن تذكرة بمسح رمز QR الخاص بها.",
+      "تذكرة حرارية أقصر: رمز QR بجانب النص.",
+      "رمز المدير: يمكن للمدير رؤية جميع التذاكر وتحريرها من AMI Vendeur.",
+      "تحديث سياسة الخصوصية: تقارير الأخطاء، ويمكنكم إيقافها من الإعدادات."
     ]
   }
 }
